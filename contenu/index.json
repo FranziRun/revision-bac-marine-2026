@@ -1,0 +1,296 @@
+{
+  "project": "Revision Bac Marine 2026",
+  "updated": "2026-05-22",
+  "format": "markdown-latex-mermaid",
+  "sources": [
+    {
+      "label": "Programme officiel philosophie terminale generale",
+      "url": "https://eduscol.education.fr/document/24043/download"
+    },
+    {
+      "label": "Ressources philosophie Eduscol",
+      "url": "https://eduscol.education.fr/1702/programmes-et-ressources-en-philosophie-voie-gt"
+    },
+    {
+      "label": "Programme officiel physique-chimie terminale generale",
+      "url": "https://eduscol.education.fr/document/22669/download"
+    },
+    {
+      "label": "Annales Eduscol bac general et technologique",
+      "url": "https://eduscol.education.fr/5199/annales-des-epreuves-du-baccalaureat-des-voies-generale-et-technologique"
+    }
+  ],
+  "coverage": {
+    "philosophie_notions": [
+      "art",
+      "bonheur",
+      "conscience",
+      "devoir",
+      "Etat",
+      "inconscient",
+      "justice",
+      "langage",
+      "liberte",
+      "nature",
+      "raison",
+      "religion",
+      "science",
+      "technique",
+      "temps",
+      "travail",
+      "verite"
+    ],
+    "physique_chimie_themes": [
+      "Constitution et transformations de la matiere",
+      "Mouvement et interactions",
+      "L'energie : conversions et transferts",
+      "Ondes et signaux"
+    ],
+    "mathematiques": [
+      "suites",
+      "fonctions",
+      "derivation",
+      "convexite",
+      "primitives",
+      "equations differentielles",
+      "probabilites",
+      "variables aleatoires",
+      "geometrie dans l'espace",
+      "exponentielle",
+      "logarithme",
+      "algorithmique"
+    ]
+  },
+  "items": [
+    {
+      "id": "parcours-120h",
+      "subject": "transversal",
+      "title": "Parcours de revision 120h",
+      "path": "00-parcours-120h.md",
+      "duration_hours": 120,
+      "priority": "haute",
+      "type": "parcours",
+      "keywords": ["planning", "120h", "revision", "alternance"]
+    },
+    {
+      "id": "philo-methodes",
+      "subject": "philosophie",
+      "title": "Methodes bac : dissertation, explication, citations",
+      "path": "philosophie/00-methodes-bac.md",
+      "duration_hours": 4,
+      "priority": "haute",
+      "type": "methode",
+      "keywords": ["dissertation", "explication de texte", "problematique", "citation"]
+    },
+    {
+      "id": "philo-connaissance",
+      "subject": "philosophie",
+      "title": "Conscience, inconscient, raison, science, verite",
+      "path": "philosophie/01-connaissance-et-verite.md",
+      "duration_hours": 8,
+      "priority": "haute",
+      "type": "fiche-notions",
+      "keywords": ["conscience", "inconscient", "raison", "science", "verite"]
+    },
+    {
+      "id": "philo-existence",
+      "subject": "philosophie",
+      "title": "Bonheur, liberte, devoir, temps",
+      "path": "philosophie/02-existence-liberte-devoir.md",
+      "duration_hours": 8,
+      "priority": "haute",
+      "type": "fiche-notions",
+      "keywords": ["bonheur", "liberte", "devoir", "temps"]
+    },
+    {
+      "id": "philo-culture-politique",
+      "subject": "philosophie",
+      "title": "Art, langage, travail, technique, nature, religion, Etat, justice",
+      "path": "philosophie/03-culture-politique-et-nature.md",
+      "duration_hours": 8,
+      "priority": "haute",
+      "type": "fiche-notions",
+      "keywords": ["art", "langage", "travail", "technique", "nature", "religion", "Etat", "justice"]
+    },
+    {
+      "id": "philo-sujets",
+      "subject": "philosophie",
+      "title": "Banque de sujets corriges",
+      "path": "philosophie/04-sujets-corriges.md",
+      "duration_hours": 8,
+      "priority": "haute",
+      "type": "sujets-corriges",
+      "keywords": ["introduction", "plan detaille", "conclusion"]
+    },
+    {
+      "id": "philo-citations-exemples",
+      "subject": "philosophie",
+      "title": "Banque de citations et exemples utilisables",
+      "path": "philosophie/05-banque-citations-exemples.md",
+      "duration_hours": 6,
+      "priority": "haute",
+      "type": "banque-references",
+      "keywords": ["citations", "exemples", "auteurs", "notions"]
+    },
+    {
+      "id": "philo-sujets-supplementaires",
+      "subject": "philosophie",
+      "title": "Sujets supplementaires corriges",
+      "path": "philosophie/06-sujets-supplementaires.md",
+      "duration_hours": 8,
+      "priority": "haute",
+      "type": "sujets-corriges",
+      "keywords": ["art", "travail", "religion", "langage", "plans"]
+    },
+    {
+      "id": "philo-memorisation-active",
+      "subject": "philosophie",
+      "title": "Memorisation active en philosophie",
+      "path": "philosophie/07-memorisation-active.md",
+      "duration_hours": 6,
+      "priority": "haute",
+      "type": "memorisation",
+      "keywords": ["definitions", "distinctions", "auteurs", "plans flash"]
+    },
+    {
+      "id": "pc-formulaire",
+      "subject": "physique-chimie",
+      "title": "Formulaire et methodes transversales",
+      "path": "physique-chimie/00-formulaire-methodes.md",
+      "duration_hours": 4,
+      "priority": "haute",
+      "type": "formulaire",
+      "keywords": ["unites", "incertitudes", "methodes", "formules"]
+    },
+    {
+      "id": "pc-transformations",
+      "subject": "physique-chimie",
+      "title": "Transformations de la matiere",
+      "path": "physique-chimie/01-transformations-matiere.md",
+      "duration_hours": 8,
+      "priority": "haute",
+      "type": "cours-exercices",
+      "keywords": ["avancement", "equilibre", "quotient reactionnel", "oxydoreduction"]
+    },
+    {
+      "id": "pc-acide-base",
+      "subject": "physique-chimie",
+      "title": "Acide-base, titrages, cinetique",
+      "path": "physique-chimie/02-acide-base-titrages-cinetique.md",
+      "duration_hours": 8,
+      "priority": "haute",
+      "type": "cours-exercices",
+      "keywords": ["pH", "pKa", "titrage", "temps de demi-reaction"]
+    },
+    {
+      "id": "pc-organique",
+      "subject": "physique-chimie",
+      "title": "Chimie organique, synthese et spectroscopie",
+      "path": "physique-chimie/03-organique-spectroscopie.md",
+      "duration_hours": 6,
+      "priority": "moyenne",
+      "type": "cours-exercices",
+      "keywords": ["groupes caracteristiques", "rendement", "IR", "RMN"]
+    },
+    {
+      "id": "pc-mecanique",
+      "subject": "physique-chimie",
+      "title": "Mouvement et interactions",
+      "path": "physique-chimie/04-mecanique.md",
+      "duration_hours": 8,
+      "priority": "haute",
+      "type": "cours-exercices",
+      "keywords": ["vecteurs", "Newton", "energie mecanique", "champ gravitationnel"]
+    },
+    {
+      "id": "pc-energie",
+      "subject": "physique-chimie",
+      "title": "Energie, thermodynamique et fluides",
+      "path": "physique-chimie/05-energie-thermodynamique-fluides.md",
+      "duration_hours": 8,
+      "priority": "haute",
+      "type": "cours-exercices",
+      "keywords": ["premier principe", "gaz parfait", "Bernoulli", "capacite thermique"]
+    },
+    {
+      "id": "pc-ondes",
+      "subject": "physique-chimie",
+      "title": "Ondes, signaux, optique et electricite",
+      "path": "physique-chimie/06-ondes-signaux-electricite.md",
+      "duration_hours": 8,
+      "priority": "haute",
+      "type": "cours-exercices",
+      "keywords": ["ondes", "diffraction", "interferences", "condensateur", "capteurs"]
+    },
+    {
+      "id": "pc-capacites-experimentales",
+      "subject": "physique-chimie",
+      "title": "Capacites experimentales et exploitation de donnees",
+      "path": "physique-chimie/07-capacites-experimentales.md",
+      "duration_hours": 6,
+      "priority": "haute",
+      "type": "methodes-experimentales",
+      "keywords": ["ECE", "incertitudes", "protocoles", "graphiques", "etalonnage"]
+    },
+    {
+      "id": "pc-exercices-type-bac",
+      "subject": "physique-chimie",
+      "title": "Exercices type bac",
+      "path": "physique-chimie/08-exercices-type-bac.md",
+      "duration_hours": 8,
+      "priority": "haute",
+      "type": "exercices",
+      "keywords": ["titrage", "mecanique", "energie", "ondes", "RC", "gaz parfait"]
+    },
+    {
+      "id": "pc-formules-pieges",
+      "subject": "physique-chimie",
+      "title": "Formules essentielles et pieges de revision",
+      "path": "physique-chimie/09-formules-pieges-revisions.md",
+      "duration_hours": 6,
+      "priority": "haute",
+      "type": "revision-rapide",
+      "keywords": ["formules", "unites", "conditions", "pieges"]
+    },
+    {
+      "id": "pc-exercices-progressifs",
+      "subject": "physique-chimie",
+      "title": "Banque d'exercices progressifs",
+      "path": "physique-chimie/10-banque-exercices-progressifs.md",
+      "duration_hours": 8,
+      "priority": "haute",
+      "type": "exercices",
+      "keywords": ["automatismes", "methodes bac", "problemes mixtes"]
+    },
+    {
+      "id": "math-annales",
+      "subject": "mathematiques",
+      "title": "Selection d'annales recentes",
+      "path": "mathematiques/01-annales-selection.md",
+      "duration_hours": 24,
+      "priority": "haute",
+      "type": "annales",
+      "keywords": ["sujets officiels", "2023", "2024", "2025", "specialite mathematiques"]
+    },
+    {
+      "id": "math-grille-couverture",
+      "subject": "mathematiques",
+      "title": "Grille de couverture des annales mathematiques",
+      "path": "mathematiques/02-grille-couverture-annales.md",
+      "duration_hours": 2,
+      "priority": "haute",
+      "type": "grille-suivi",
+      "keywords": ["couverture programme", "diagnostic", "annales", "PDF"]
+    },
+    {
+      "id": "validation-premium",
+      "subject": "transversal",
+      "title": "Validation premium des contenus",
+      "path": "validation-premium.md",
+      "duration_hours": 1,
+      "priority": "haute",
+      "type": "validation",
+      "keywords": ["controle qualite", "couverture", "finalisation"]
+    }
+  ]
+}

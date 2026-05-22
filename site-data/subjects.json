@@ -1,0 +1,34 @@
+{
+  "philosophie": {
+    "label": "Philosophie",
+    "shortLabel": "Philo",
+    "accent": "#2f5f9f",
+    "targetBlocks": 12,
+    "targetHours": 48,
+    "description": "Notions, auteurs, citations, exemples et sujets corriges pour produire une copie solide."
+  },
+  "physique-chimie": {
+    "label": "Physique-chimie",
+    "shortLabel": "Physique",
+    "accent": "#087f73",
+    "targetBlocks": 12,
+    "targetHours": 48,
+    "description": "Cours, formules, phenomenes, methodes experimentales et exercices type bac."
+  },
+  "mathematiques": {
+    "label": "Mathematiques",
+    "shortLabel": "Maths",
+    "accent": "#7451a6",
+    "targetBlocks": 6,
+    "targetHours": 24,
+    "description": "Annales recentes uniquement, avec PDF locaux et grilles d'exploitation."
+  },
+  "transversal": {
+    "label": "Organisation",
+    "shortLabel": "Organisation",
+    "accent": "#7a6240",
+    "targetBlocks": 0,
+    "targetHours": 0,
+    "description": "Parcours, validation et suivi general."
+  }
+}

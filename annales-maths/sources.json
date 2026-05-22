@@ -1,0 +1,79 @@
+{
+  "updated": "2026-05-23",
+  "source_priority": ["APMEP", "Eduscol"],
+  "note": "Les PDF locaux sont des sujets d'annales de specialite mathematiques terminale generale. Les liens APMEP sont conserves pour tracabilite.",
+  "items": [
+    {
+      "file": "2025-metropole-sujet-1.pdf",
+      "session": 2025,
+      "centre": "Metropole",
+      "jour": "J1",
+      "date_epreuve": "2025-06-17",
+      "source_page": "https://www.apmep.fr/Annee-2025",
+      "source_pdf": "https://www.apmep.fr/IMG/pdf/Metro_J1_17_06_2025_DV.pdf"
+    },
+    {
+      "file": "2025-metropole-sujet-2.pdf",
+      "session": 2025,
+      "centre": "Metropole",
+      "jour": "J2",
+      "date_epreuve": "2025-06-18",
+      "source_page": "https://www.apmep.fr/Annee-2025",
+      "source_pdf": "https://www.apmep.fr/IMG/pdf/Metropole__spe_J2_18_06_2025_DV_2.pdf"
+    },
+    {
+      "file": "2025-asie-sujet-1.pdf",
+      "session": 2025,
+      "centre": "Asie",
+      "jour": "J1",
+      "date_epreuve": "2025-06-11",
+      "source_page": "https://www.apmep.fr/Annee-2025",
+      "source_pdf": "https://www.apmep.fr/IMG/pdf/Asie_spe_J1_11_06_2025_DV.pdf"
+    },
+    {
+      "file": "2025-amerique-nord-j1.pdf",
+      "session": 2025,
+      "centre": "Amerique du Nord",
+      "jour": "J1",
+      "date_epreuve": "2025-05-21",
+      "source_page": "https://www.apmep.fr/Annee-2025",
+      "source_pdf": "https://www.apmep.fr/IMG/pdf/Ame_rique_du_Nord_J1_spe_21_05_2025_FK.pdf"
+    },
+    {
+      "file": "2025-amerique-nord-j2.pdf",
+      "session": 2025,
+      "centre": "Amerique du Nord",
+      "jour": "J2",
+      "date_epreuve": "2025-05-22",
+      "source_page": "https://www.apmep.fr/Annee-2025",
+      "source_pdf": "https://www.apmep.fr/IMG/pdf/Amerique_du_Nord_J2_spe_22_05_2025_DV_FK.pdf"
+    },
+    {
+      "file": "2024-metropole-sujet-1.pdf",
+      "session": 2024,
+      "centre": "Metropole",
+      "jour": "J1",
+      "date_epreuve": "2024-06-19",
+      "source_page": "https://www.apmep.fr/Annee-2024",
+      "source_pdf": "https://www.apmep.fr/IMG/pdf/Metropole_J1_spe_19_06_2024_VTFK.pdf"
+    },
+    {
+      "file": "2024-metropole-sujet-2.pdf",
+      "session": 2024,
+      "centre": "Metropole",
+      "jour": "J2",
+      "date_epreuve": "2024-06-20",
+      "source_page": "https://www.apmep.fr/Annee-2024",
+      "source_pdf": "https://www.apmep.fr/IMG/pdf/Me_tropole_J2_spe_20_06_2024_VTFK.pdf"
+    },
+    {
+      "file": "2024-asie-sujet-1.pdf",
+      "session": 2024,
+      "centre": "Asie",
+      "jour": "J1",
+      "date_epreuve": "2024-06-10",
+      "source_page": "https://www.apmep.fr/Annee-2024",
+      "source_pdf": "https://www.apmep.fr/IMG/pdf/Spe_Asie_J1_10_06_2024_DV.pdf"
+    }
+  ]
+}

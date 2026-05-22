@@ -1,0 +1,380 @@
+{
+  "title": "Site de revision du bac pour Marine",
+  "start": "2026-05-23",
+  "end": "2026-06-14",
+  "totalHours": 120,
+  "blockHours": 4,
+  "targets": {
+    "philosophie": { "blocks": 12, "hours": 48, "ratio": 0.4 },
+    "physique-chimie": { "blocks": 12, "hours": 48, "ratio": 0.4 },
+    "mathematiques": { "blocks": 6, "hours": 24, "ratio": 0.2 }
+  },
+  "days": [
+    {
+      "date": "2026-05-23",
+      "label": "Samedi 23 mai",
+      "sessions": [
+        {
+          "id": "b01",
+          "slot": "Matin",
+          "subject": "philosophie",
+          "title": "Methodes bac : dissertation, explication, citations",
+          "contentId": "philo-methodes",
+          "goal": "Installer la methode de copie et les reflexes de problematisation.",
+          "deliverable": "Une introduction redigee et une checklist personnelle."
+        },
+        {
+          "id": "b02",
+          "slot": "Apres-midi",
+          "subject": "physique-chimie",
+          "title": "Formulaire, unites et methodes transversales",
+          "contentId": "pc-formulaire",
+          "goal": "Revoir les grandeurs, conversions, unites et methodes de resolution.",
+          "deliverable": "Une fiche de 15 formules avec unites."
+        }
+      ]
+    },
+    {
+      "date": "2026-05-24",
+      "label": "Dimanche 24 mai",
+      "sessions": [
+        {
+          "id": "b03",
+          "slot": "Matin",
+          "subject": "philosophie",
+          "title": "Conscience, inconscient, raison, science, verite",
+          "contentId": "philo-connaissance",
+          "goal": "Maitriser les notions liees a la connaissance et aux limites du vrai.",
+          "deliverable": "5 couples auteur/idee memorises."
+        },
+        {
+          "id": "b04",
+          "slot": "Apres-midi",
+          "subject": "physique-chimie",
+          "title": "Transformations de la matiere",
+          "contentId": "pc-transformations",
+          "goal": "Savoir faire un tableau d'avancement et raisonner sur un equilibre.",
+          "deliverable": "Deux exercices corriges et un tableau d'avancement complet."
+        }
+      ]
+    },
+    {
+      "date": "2026-05-27",
+      "label": "Mercredi 27 mai",
+      "sessions": [
+        {
+          "id": "b05",
+          "slot": "Matin",
+          "subject": "mathematiques",
+          "title": "Annale 2025 Metropole sujet 1",
+          "contentId": "math-annales",
+          "pdf": "annales-maths/2025-metropole-sujet-1.pdf",
+          "goal": "Faire un premier diagnostic recent en conditions bac.",
+          "deliverable": "Grille d'auto-diagnostic remplie."
+        },
+        {
+          "id": "b06",
+          "slot": "Apres-midi",
+          "subject": "physique-chimie",
+          "title": "Acide-base, titrages et cinetique",
+          "contentId": "pc-acide-base",
+          "goal": "Consolider pH, pKa, equivalence et temps de demi-reaction.",
+          "deliverable": "Un titrage resolu avec relation stoechiometrique."
+        }
+      ]
+    },
+    {
+      "date": "2026-05-30",
+      "label": "Samedi 30 mai",
+      "sessions": [
+        {
+          "id": "b07",
+          "slot": "Matin",
+          "subject": "philosophie",
+          "title": "Bonheur, liberte, devoir, temps",
+          "contentId": "philo-existence",
+          "goal": "Comprendre les tensions entre desir, autonomie, obligation et finitude.",
+          "deliverable": "Un plan flash sur liberte/devoir."
+        },
+        {
+          "id": "b08",
+          "slot": "Apres-midi",
+          "subject": "physique-chimie",
+          "title": "Mouvement et interactions",
+          "contentId": "pc-mecanique",
+          "goal": "Savoir poser un bilan de forces et appliquer Newton ou l'energie.",
+          "deliverable": "Un probleme de mouvement resolu proprement."
+        }
+      ]
+    },
+    {
+      "date": "2026-05-31",
+      "label": "Dimanche 31 mai",
+      "sessions": [
+        {
+          "id": "b09",
+          "slot": "Matin",
+          "subject": "philosophie",
+          "title": "Culture, politique et nature",
+          "contentId": "philo-culture-politique",
+          "goal": "Relier art, langage, travail, technique, Etat et justice.",
+          "deliverable": "6 exemples polyvalents utilisables en dissertation."
+        },
+        {
+          "id": "b10",
+          "slot": "Apres-midi",
+          "subject": "physique-chimie",
+          "title": "Energie, thermodynamique et fluides",
+          "contentId": "pc-energie",
+          "goal": "Maitriser bilans d'energie, gaz parfaits et debits.",
+          "deliverable": "Une fiche conditions d'application des formules."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-03",
+      "label": "Mercredi 3 juin",
+      "sessions": [
+        {
+          "id": "b11",
+          "slot": "Matin",
+          "subject": "mathematiques",
+          "title": "Annale 2025 Metropole sujet 2",
+          "contentId": "math-annales",
+          "pdf": "annales-maths/2025-metropole-sujet-2.pdf",
+          "goal": "Stabiliser le format et repérer les chapitres fragiles.",
+          "deliverable": "Liste de 3 erreurs a corriger avant la prochaine annale."
+        },
+        {
+          "id": "b12",
+          "slot": "Apres-midi",
+          "subject": "philosophie",
+          "title": "Banque de citations et exemples",
+          "contentId": "philo-citations-exemples",
+          "goal": "Constituer une reserve d'auteurs et d'exemples mobilisables.",
+          "deliverable": "12 references auteur/idee apprises."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-06",
+      "label": "Samedi 6 juin",
+      "sessions": [
+        {
+          "id": "b13",
+          "slot": "Matin",
+          "subject": "physique-chimie",
+          "title": "Ondes, signaux, optique et electricite",
+          "contentId": "pc-ondes",
+          "goal": "Revoir diffraction, interferences, photons, lentilles et circuit RC.",
+          "deliverable": "10 formules reecrites sans aide."
+        },
+        {
+          "id": "b14",
+          "slot": "Apres-midi",
+          "subject": "philosophie",
+          "title": "Sujets corriges 1 et 2",
+          "contentId": "philo-sujets",
+          "goal": "Etudier deux copies modele : liberte et verite.",
+          "deliverable": "Deux introductions reconstruites sans regarder."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-07",
+      "label": "Dimanche 7 juin",
+      "sessions": [
+        {
+          "id": "b15",
+          "slot": "Matin",
+          "subject": "physique-chimie",
+          "title": "Chimie organique, synthese et spectroscopie",
+          "contentId": "pc-organique",
+          "goal": "Revoir familles organiques, rendement, IR et RMN.",
+          "deliverable": "Une fiche familles chimiques + rendement."
+        },
+        {
+          "id": "b16",
+          "slot": "Apres-midi",
+          "subject": "philosophie",
+          "title": "Sujets corriges 3 et 4",
+          "contentId": "philo-sujets",
+          "goal": "Etudier technique/nature et justice/egalite.",
+          "deliverable": "Deux plans detailles reconstruits."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-08",
+      "label": "Lundi 8 juin",
+      "sessions": [
+        {
+          "id": "b17",
+          "slot": "Matin",
+          "subject": "mathematiques",
+          "title": "Annale 2025 Asie sujet 1",
+          "contentId": "math-annales",
+          "pdf": "annales-maths/2025-asie-sujet-1.pdf",
+          "goal": "Diversifier les exercices et renforcer geometrie/probabilites/analyse.",
+          "deliverable": "Grille de couverture mise a jour."
+        },
+        {
+          "id": "b18",
+          "slot": "Apres-midi",
+          "subject": "physique-chimie",
+          "title": "Exercices type bac",
+          "contentId": "pc-exercices-type-bac",
+          "goal": "Faire des exercices mixtes en conditions de redaction.",
+          "deliverable": "5 exercices notes A/B/C/D."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-09",
+      "label": "Mardi 9 juin",
+      "sessions": [
+        {
+          "id": "b19",
+          "slot": "Matin",
+          "subject": "philosophie",
+          "title": "Sujets supplementaires corriges",
+          "contentId": "philo-sujets-supplementaires",
+          "goal": "Travailler art, travail, religion et langage.",
+          "deliverable": "Une introduction redigee en 20 minutes."
+        },
+        {
+          "id": "b20",
+          "slot": "Apres-midi",
+          "subject": "physique-chimie",
+          "title": "Capacites experimentales",
+          "contentId": "pc-capacites-experimentales",
+          "goal": "Savoir exploiter graphique, incertitude, titrage, etalonnage, video.",
+          "deliverable": "Une phrase-type sur incertitude et compatibilite."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-10",
+      "label": "Mercredi 10 juin",
+      "sessions": [
+        {
+          "id": "b21",
+          "slot": "Matin",
+          "subject": "mathematiques",
+          "title": "Annale 2025 Amerique du Nord J1",
+          "contentId": "math-annales",
+          "pdf": "annales-maths/2025-amerique-nord-j1.pdf",
+          "goal": "Travailler suites, probabilites, geometrie et analyse.",
+          "deliverable": "Chapitre le plus faible identifie."
+        },
+        {
+          "id": "b22",
+          "slot": "Apres-midi",
+          "subject": "philosophie",
+          "title": "Memorisation active",
+          "contentId": "philo-memorisation-active",
+          "goal": "Fixer definitions, distinctions, auteurs et plans flash.",
+          "deliverable": "17 definitions recitees a voix haute."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-11",
+      "label": "Jeudi 11 juin",
+      "sessions": [
+        {
+          "id": "b23",
+          "slot": "Matin",
+          "subject": "physique-chimie",
+          "title": "Formules essentielles et pieges",
+          "contentId": "pc-formules-pieges",
+          "goal": "Automatiser les formules, unites, conditions et pieges.",
+          "deliverable": "Formulaire reecrit sans regarder."
+        },
+        {
+          "id": "b24",
+          "slot": "Apres-midi",
+          "subject": "philosophie",
+          "title": "Entrainement dissertation",
+          "contentId": "philo-sujets",
+          "goal": "Rediger une introduction complete et un plan detaille.",
+          "deliverable": "Sujet traite en 1h30 puis auto-correction."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-12",
+      "label": "Vendredi 12 juin",
+      "sessions": [
+        {
+          "id": "b25",
+          "slot": "Matin",
+          "subject": "mathematiques",
+          "title": "Annale 2025 Amerique du Nord J2",
+          "contentId": "math-annales",
+          "pdf": "annales-maths/2025-amerique-nord-j2.pdf",
+          "goal": "Consolider logarithme, suites, probabilites et geometrie.",
+          "deliverable": "Questions bloquees listees avec chapitre associe."
+        },
+        {
+          "id": "b26",
+          "slot": "Apres-midi",
+          "subject": "physique-chimie",
+          "title": "Banque d'exercices progressifs",
+          "contentId": "pc-exercices-progressifs",
+          "goal": "Combler les lacunes par niveaux d'automatismes.",
+          "deliverable": "Grille A/B/C/D remplie."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-13",
+      "label": "Samedi 13 juin",
+      "sessions": [
+        {
+          "id": "b27",
+          "slot": "Matin",
+          "subject": "philosophie",
+          "title": "Revision globale : citations, exemples, plans flash",
+          "contentId": "philo-citations-exemples",
+          "goal": "Mobiliser rapidement references et exemples pour n'importe quel sujet.",
+          "deliverable": "15 cartes auteur/idee recitees."
+        },
+        {
+          "id": "b28",
+          "slot": "Apres-midi",
+          "subject": "physique-chimie",
+          "title": "Sujet mixte personnel : formules + exercices",
+          "contentId": "pc-exercices-progressifs",
+          "goal": "Melanger chimie, mecanique, ondes et energie en conditions bac.",
+          "deliverable": "Une page d'erreurs recurrentes."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-14",
+      "label": "Dimanche 14 juin",
+      "sessions": [
+        {
+          "id": "b29",
+          "slot": "Matin",
+          "subject": "mathematiques",
+          "title": "Annale reserve 2024 selon lacunes",
+          "contentId": "math-grille-couverture",
+          "pdf": "annales-maths/2024-asie-sujet-1.pdf",
+          "goal": "Choisir un sujet de reserve pour couvrir le chapitre le plus fragile.",
+          "deliverable": "Dernier bilan maths, sans correction redigee."
+        },
+        {
+          "id": "b30",
+          "slot": "Apres-midi",
+          "subject": "philosophie",
+          "title": "Derniere synthese philosophie",
+          "contentId": "philo-memorisation-active",
+          "goal": "Reprendre definitions, distinctions et introductions types sans surcharge.",
+          "deliverable": "Une feuille finale : 17 notions, 12 auteurs, 6 exemples."
+        }
+      ]
+    }
+  ]
+}

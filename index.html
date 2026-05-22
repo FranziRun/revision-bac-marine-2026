@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Revisions Bac Marine 2026</title>
+    <meta name="description" content="Site de revision du bac pour Marine : philosophie, physique-chimie et annales de mathematiques.">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [["$", "$"]],
+          displayMath: [["$$", "$$"]],
+          processEscapes: true
+        },
+        options: {
+          skipHtmlTags: ["script", "noscript", "style", "textarea", "pre", "code"]
+        }
+      };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <script defer src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navigation principale">
+        <div class="brand">
+          <div class="brand-mark">M</div>
+          <div>
+            <p class="eyebrow">Bac 2026</p>
+            <h1>Revisions de Marine</h1>
+          </div>
+        </div>
+
+        <nav class="nav-list">
+          <button class="nav-item active" data-view="dashboard">
+            <i data-lucide="layout-dashboard"></i>
+            <span>Tableau de bord</span>
+          </button>
+          <button class="nav-item" data-view="planning">
+            <i data-lucide="calendar-days"></i>
+            <span>Planning</span>
+          </button>
+          <button class="nav-item" data-view="philosophie">
+            <i data-lucide="library"></i>
+            <span>Philosophie</span>
+          </button>
+          <button class="nav-item" data-view="physique-chimie">
+            <i data-lucide="atom"></i>
+            <span>Physique-chimie</span>
+          </button>
+          <button class="nav-item" data-view="mathematiques">
+            <i data-lucide="file-text"></i>
+            <span>Mathematiques</span>
+          </button>
+          <button class="nav-item" data-view="progression">
+            <i data-lucide="chart-no-axes-column-increasing"></i>
+            <span>Progression</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="ratio-line">
+            <span>40%</span>
+            <span>40%</span>
+            <span>20%</span>
+          </div>
+          <p>Philosophie, physique-chimie, mathematiques par annales.</p>
+        </div>
+      </aside>
+
+      <main class="main-panel">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Site de revision du bac pour Marine</p>
+            <h2 id="view-title">Tableau de bord</h2>
+          </div>
+          <div class="topbar-actions">
+            <button class="ghost-button" id="reset-progress" type="button">
+              <i data-lucide="rotate-ccw"></i>
+              <span>Remettre a zero</span>
+            </button>
+          </div>
+        </header>
+
+        <section id="dashboard-view" class="view active" aria-labelledby="view-title">
+          <div id="dashboard-content"></div>
+        </section>
+
+        <section id="planning-view" class="view" aria-labelledby="view-title">
+          <div id="planning-content"></div>
+        </section>
+
+        <section id="philosophie-view" class="view" aria-labelledby="view-title">
+          <div id="philosophie-content"></div>
+        </section>
+
+        <section id="physique-chimie-view" class="view" aria-labelledby="view-title">
+          <div id="physique-content"></div>
+        </section>
+
+        <section id="mathematiques-view" class="view" aria-labelledby="view-title">
+          <div id="maths-content"></div>
+        </section>
+
+        <section id="progression-view" class="view" aria-labelledby="view-title">
+          <div id="progression-content"></div>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="reader-dialog" class="reader-dialog">
+      <div class="reader-frame">
+        <header class="reader-header">
+          <div>
+            <p class="eyebrow" id="reader-subtitle">Fiche</p>
+            <h2 id="reader-title">Contenu</h2>
+          </div>
+          <button class="icon-button" id="reader-close" type="button" aria-label="Fermer">
+            <i data-lucide="x"></i>
+          </button>
+        </header>
+        <article id="reader-body" class="markdown-body"></article>
+      </div>
+    </dialog>
+  </body>
+</html>
