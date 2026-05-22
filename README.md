@@ -24,6 +24,8 @@ Il vaut mieux utiliser un petit serveur local plutot que d'ouvrir directement `i
 
 Le site est statique : il suffit de publier la racine du depot avec GitHub Pages.
 
+Le fichier `.nojekyll` doit rester a la racine. Il evite que GitHub Pages transforme ou masque les fichiers Markdown contenus dans `contenu/`, car l'application les charge directement.
+
 Fichiers principaux :
 
 - `index.html`
