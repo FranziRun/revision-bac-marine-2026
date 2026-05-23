@@ -146,3 +146,243 @@ References utiles : Bachelard, Popper, Galilee.
 - III. Il faut preferer la verite, mais avec exigence morale sur la maniere et le contexte de sa communication.
 
 References utiles : Platon, Kant, Nietzsche.
+
+## 7. Approfondissement : les grandes oppositions a maitriser
+
+Cette fiche du 24 mai doit permettre a Marine de traiter des sujets tres varies. Il faut donc connaitre les oppositions structurantes.
+
+| Opposition | Question philosophique | Exemple de sujet |
+|---|---|---|
+| Opinion / savoir | Une croyance peut-elle valoir comme connaissance ? | La science suffit-elle a combattre l'opinion ? |
+| Apparence / realite | Ce qui se montre est-il ce qui est ? | Peut-on se fier aux apparences ? |
+| Certitude / verite | Etre certain, est-ce etre dans le vrai ? | La certitude est-elle un critere de verite ? |
+| Raison / experience | Connait-on par deduction ou par observation ? | L'experience suffit-elle a prouver ? |
+| Demonstration / interpretation | Tout peut-il etre prouve ? | Y a-t-il des verites indiscutables ? |
+| Conscience / inconscient | Le sujet se connait-il lui-meme ? | Sommes-nous transparents a nous-memes ? |
+| Objectivite / point de vue | Peut-on sortir de toute perspective ? | Toute verite est-elle relative ? |
+
+## 8. Citations incontournables et exemples d'utilisation
+
+| Auteur | Citation courte | Comment l'utiliser |
+|---|---|---|
+| Platon | Allegorie de la caverne | L'opinion peut prendre des ombres pour la realite ; connaitre suppose un effort de conversion. |
+| Descartes | "Je pense, donc je suis" | La conscience donne une certitude premiere, meme quand tout le reste est douteux. |
+| Pascal | "Le coeur a ses raisons" | La raison demonstrative ne suffit pas a epuiser toutes les formes de verite humaine. |
+| Kant | "Ose penser par toi-meme" | La raison critique libere de la tutelle et des prejuges. |
+| Bachelard | "L'opinion pense mal" | La science commence par une rupture avec l'evidence immediate. |
+| Popper | Refutabilite | Une theorie scientifique doit accepter le risque d'etre contredite par l'experience. |
+| Freud | "Le moi n'est pas maitre" | La conscience ne donne pas une connaissance totale de soi. |
+| Nietzsche | Interpretation | Nos jugements de verite sont souvent lies a des valeurs et a des perspectives. |
+| Bergson | "La conscience signifie memoire" | La conscience n'est pas un instant isole mais une duree qui conserve le passe. |
+
+Attention : il ne faut pas ecrire "Nietzsche dit que tout est faux". Il montre plutot que nos pretendues verites sont souvent prises dans une perspective. Cela permet de critiquer le dogmatisme, pas de dire que tout se vaut.
+
+## 9. Exemples classiques a connaitre
+
+### 9.1. La caverne de Platon
+
+Des prisonniers voient des ombres et les prennent pour la realite. L'un d'eux sort, souffre d'abord de la lumiere, puis comprend que ce qu'il voyait n'etait qu'apparence.
+
+Utilisation :
+
+- opinion contre verite ;
+- difficulte de connaitre ;
+- role liberateur mais douloureux de la verite ;
+- resistance de ceux qui restent dans l'illusion.
+
+Sujet possible : **La verite est-elle toujours desirable ?**
+
+### 9.2. Le doute cartesien
+
+Descartes doute des sens, du monde, des raisonnements, mais decouvre une certitude : s'il doute, il pense ; s'il pense, il existe comme sujet pensant.
+
+Utilisation :
+
+- conscience ;
+- certitude ;
+- fondement de la connaissance ;
+- difference entre opinion probable et evidence rationnelle.
+
+Sujet possible : **La conscience est-elle une connaissance ?**
+
+### 9.3. L'experience scientifique contre l'evidence
+
+Le Soleil semble tourner autour de la Terre. Pourtant l'astronomie moderne montre que l'evidence sensible est trompeuse.
+
+Utilisation :
+
+- science contre perception immediate ;
+- modele contre apparence ;
+- Bachelard : connaitre, c'est corriger.
+
+Sujet possible : **L'experience suffit-elle a connaitre ?**
+
+### 9.4. Le lapsus freudien
+
+Une personne dit un mot a la place d'un autre. Le lapsus peut etre interprete comme le signe d'un desir, d'une crainte ou d'un conflit inconscient.
+
+Utilisation :
+
+- limites de l'introspection ;
+- inconscient ;
+- responsabilite et connaissance de soi.
+
+Sujet possible : **Peut-on se mentir a soi-meme ?**
+
+### 9.5. Les algorithmes de recommandation
+
+Une plateforme propose des contenus en fonction de nos comportements passes. Nous croyons parfois choisir librement ce que nous voyons, alors que nos choix sont orientes.
+
+Utilisation :
+
+- conscience et illusion ;
+- technique et verite ;
+- opinion enfermee dans une bulle de confirmation.
+
+Sujet possible : **Sommes-nous responsables de nos opinions ?**
+
+## 10. Methodes pour dissertation sur connaissance/verite
+
+### Sujet A : Peut-on douter de tout ?
+
+Analyse :
+
+- "Peut-on" : possibilite logique et existentielle.
+- "Douter" : suspendre son jugement, ne pas tenir pour vrai.
+- "Tout" : les sens, les autres, soi, la raison, le monde.
+
+Probleme :
+
+Si je doute vraiment de tout, il semble que plus rien ne soit certain. Mais le doute lui-meme suppose un sujet qui doute et une exigence de verite.
+
+Plan detaille :
+
+I. Le doute est necessaire pour sortir de l'opinion.
+
+- Les sens trompent.
+- Les traditions peuvent transmettre des prejuges.
+- Descartes utilise le doute comme methode.
+
+II. Mais douter de tout de facon absolue est impossible ou invivable.
+
+- Pour douter, il faut deja penser.
+- La vie pratique exige des confiances minimales.
+- Un doute sans fin devient sterilite.
+
+III. Il faut distinguer le doute methodique et le scepticisme total.
+
+- Le doute methodique cherche une verite plus solide.
+- Il n'est pas refus de toute verite.
+- Reponse : on peut douter de tout provisoirement, mais pas s'installer durablement dans un doute absolu.
+
+Conclusion possible :
+
+> Le doute est indispensable lorsqu'il arrache l'esprit aux opinions recues et aux evidences trompeuses. Mais il ne peut pas etre une fin en soi : douter de tout absolument rendrait impossible toute pensee et toute action. Le doute philosophique vaut donc comme methode pour mieux fonder la verite, non comme negation definitive de toute certitude.
+
+### Sujet B : La science peut-elle tout expliquer ?
+
+Analyse :
+
+- "Science" : connaissance methodique et verifiable.
+- "Tout" : phenomenes naturels, humains, moraux, existentiels.
+- "Expliquer" : donner des causes, des lois, un modele intelligible.
+
+Plan detaille :
+
+I. La science explique puissamment les phenomenes.
+
+- Elle formule des lois.
+- Elle predit et verifie.
+- Exemple : chute des corps, propagation d'une onde, reaction chimique.
+
+II. Mais tout ce qui a du sens pour l'homme ne se reduit pas a une explication scientifique.
+
+- La science explique comment, pas toujours pourquoi au sens existentiel.
+- L'amour, la justice, l'art, la foi ne sont pas seulement des objets mesurables.
+- Pascal : la raison demonstrative a des limites.
+
+III. La science doit etre reconnue dans son ordre, sans devenir une metaphysique totale.
+
+- Elle est irremplacable pour connaitre objectivement.
+- Mais elle ne remplace pas l'ethique, la politique, l'esthetique.
+- Reponse : la science explique beaucoup, mais pas tout ce qui importe a l'existence humaine.
+
+## 11. Exercices progressifs
+
+### Exercice 1 : classer opinion, croyance, savoir
+
+Classe chaque phrase.
+
+1. "Je pense qu'il va pleuvoir parce que le ciel est gris."
+2. "La somme des angles d'un triangle euclidien vaut 180 degres."
+3. "Je crois que cette personne est digne de confiance."
+4. "L'eau bout a 100 degres Celsius sous pression atmospherique normale."
+5. "Cette oeuvre est belle."
+
+Correction :
+
+1. Opinion probable, fondee sur un indice.
+2. Savoir demonstratif dans un cadre mathematique.
+3. Croyance ou confiance, pas demonstration.
+4. Savoir experimental avec conditions.
+5. Jugement de gout, discutable mais pas arbitraire.
+
+### Exercice 2 : trouver une reference utile
+
+Associer une reference.
+
+| Sujet | Reference possible | Pourquoi |
+|---|---|---|
+| La conscience suffit-elle a se connaitre ? | Freud | L'inconscient limite la transparence a soi. |
+| Faut-il se fier aux apparences ? | Platon | Les apparences peuvent masquer le reel. |
+| La science est-elle une opinion mieux argumentee ? | Bachelard | La science rompt avec l'opinion. |
+| Toute verite doit-elle etre prouvee ? | Pascal | Certaines convictions ne relevent pas de la demonstration. |
+| Peut-on penser par soi-meme ? | Kant | L'autonomie de la raison exige de sortir de la tutelle. |
+
+### Exercice 3 : rediger une introduction
+
+Sujet : **La conscience nous rend-elle libres ?**
+
+Consigne : rediger une introduction en 15 lignes maximum.
+
+Elements attendus :
+
+- La conscience permet de savoir ce que l'on fait.
+- Mais savoir ne suffit pas toujours a se maitriser.
+- L'inconscient, les habitudes, les passions peuvent limiter la liberte.
+- Probleme : la conscience est-elle condition suffisante ou seulement condition necessaire de la liberte ?
+
+Introduction possible :
+
+> Etre conscient, c'est pouvoir se rapporter a soi-meme, savoir ce que l'on fait et parfois juger ses propres actes. On pourrait donc penser que la conscience nous rend libres, puisqu'elle nous arrache a l'automatisme et rend possible le choix. Pourtant, il arrive que nous sachions tres bien ce que nous faisons sans parvenir a agir autrement : les passions, les habitudes ou l'inconscient peuvent orienter nos conduites. La conscience suffit-elle alors a produire la liberte, ou n'en est-elle qu'une condition fragile ? Nous verrons d'abord qu'elle ouvre une distance indispensable a l'action libre, puis qu'elle rencontre des limites, avant de montrer que la liberte suppose un travail de lucidite et de reprise de soi.
+
+### Exercice 4 : plan detaille a completer
+
+Sujet : **La verite peut-elle etre dangereuse ?**
+
+Complete :
+
+I. La verite semble necessaire car...
+
+II. Mais elle peut etre dangereuse lorsque...
+
+III. Il faut donc...
+
+Correction possible :
+
+I. La verite semble necessaire car elle libere de l'illusion, fonde la confiance et permet une action lucide.
+
+II. Mais elle peut etre dangereuse lorsqu'elle est livree sans contexte, manipulee politiquement, ou utilisee pour humilier plutot que pour eclairer.
+
+III. Il faut donc maintenir l'exigence de verite tout en pensant ses conditions morales et politiques de transmission.
+
+## 12. Routine de travail de 4h pour le 24 mai matin
+
+| Temps | Travail |
+|---|---|
+| 30 min | Relire les notions conscience, inconscient, raison, science, verite |
+| 30 min | Apprendre 8 citations et leur usage |
+| 40 min | Faire exercices 1 et 2 |
+| 50 min | Rediger l'introduction sur conscience/liberte |
+| 50 min | Construire le plan sur la verite dangereuse |
+| 40 min | Reciter sans fiche les distinctions opinion/savoir, certitude/verite, science/croyance |
