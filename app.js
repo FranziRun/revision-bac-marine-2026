@@ -87,9 +87,16 @@ function bindNavigation() {
 function bindReader() {
   const dialog = document.getElementById("reader-dialog");
   document.getElementById("reader-close").addEventListener("click", () => dialog.close());
+  document.getElementById("reader-print").addEventListener("click", printOpenContent);
   dialog.addEventListener("click", (event) => {
     if (event.target === dialog) dialog.close();
   });
+}
+
+async function printOpenContent() {
+  const body = document.getElementById("reader-body");
+  await typesetMath(body);
+  window.print();
 }
 
 function bindReset() {

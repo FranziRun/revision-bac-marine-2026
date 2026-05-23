@@ -535,9 +535,17 @@ a {
   padding: 18px 20px;
   display: flex;
   justify-content: space-between;
+  align-items: flex-start;
   gap: 16px;
   border-bottom: 1px solid var(--line);
   background: #fff;
+}
+
+.reader-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
 }
 
 .markdown-body {
@@ -691,5 +699,109 @@ a {
   .reader-frame {
     max-height: 100vh;
     border-radius: 0;
+  }
+
+  .reader-header {
+    display: grid;
+  }
+}
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  :root {
+    --ink: #111;
+    --muted: #444;
+    --line: #c9c9c9;
+  }
+
+  html,
+  body {
+    background: #fff;
+  }
+
+  .app-shell {
+    display: none;
+  }
+
+  .reader-dialog[open] {
+    display: block;
+    position: static;
+    width: auto;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+    background: #fff;
+  }
+
+  .reader-dialog::backdrop {
+    display: none;
+  }
+
+  .reader-frame {
+    display: block;
+    max-height: none;
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .reader-header {
+    display: block;
+    padding: 0 0 10mm;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .reader-actions,
+  .icon-button,
+  .ghost-button {
+    display: none !important;
+  }
+
+  .markdown-body {
+    padding: 0;
+    overflow: visible;
+    font-size: 11pt;
+    line-height: 1.45;
+  }
+
+  .markdown-body h1,
+  .markdown-body h2,
+  .markdown-body h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .markdown-body h1 {
+    font-size: 20pt;
+  }
+
+  .markdown-body h2 {
+    font-size: 16pt;
+    margin-top: 18pt;
+  }
+
+  .markdown-body h3 {
+    font-size: 13pt;
+  }
+
+  .markdown-body table,
+  .markdown-body blockquote,
+  .markdown-body pre,
+  .markdown-body svg {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .markdown-body pre {
+    white-space: pre-wrap;
+    color: #111;
+    background: #f4f4f4;
+    border: 1px solid var(--line);
   }
 }
