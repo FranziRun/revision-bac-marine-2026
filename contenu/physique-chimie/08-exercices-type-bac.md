@@ -154,3 +154,208 @@ $$P=\\frac{nRT}{V}$$
 avec $V=1,00\\times10^{-4}\\,m^3$.
 
 Si $T$ et $n$ sont constants, $P$ est inversement proportionnelle a $V$.
+
+## Exercice 11 : titrage conductimetrique avec dilution
+
+On souhaite determiner la concentration $C_0$ d'une solution commerciale d'acide chlorhydrique. On la dilue 20 fois. On preleve ensuite $V_A=10,0\\,mL$ de la solution diluee et on titre par une solution de soude de concentration $C_B=5,00\\times10^{-2}\\,mol.L^{-1}$. L'equivalence est obtenue pour $V_E=16,4\\,mL$.
+
+Reaction :
+
+$$H_3O^+ + HO^- \\rightarrow 2H_2O$$
+
+1. Justifier que cette reaction convient pour un titrage.
+2. Calculer la concentration $C_A$ de la solution diluee.
+3. En deduire $C_0$.
+4. Expliquer comment l'equivalence serait reperee en conductimetrie.
+
+Correction :
+
+$$C_AV_A=C_BV_E$$
+
+$$C_A=\\frac{5,00\\times10^{-2}\\times16,4}{10,0}=8,20\\times10^{-2}\\,mol.L^{-1}$$
+
+La solution commerciale est 20 fois plus concentree :
+
+$$C_0=1,64\\,mol.L^{-1}$$
+
+En conductimetrie, l'equivalence se repere par une rupture de pente.
+
+## Exercice 12 : chute avec video et modele
+
+Une video donne les positions verticales d'une balle lachee sans vitesse initiale. L'axe vertical est oriente vers le bas.
+
+| $t$ (s) | 0,00 | 0,10 | 0,20 | 0,30 | 0,40 |
+|---:|---:|---:|---:|---:|---:|
+| $z$ (m) | 0,000 | 0,050 | 0,196 | 0,441 | 0,785 |
+
+1. Quel modele theorique attend-on pour $z(t)$ ?
+2. Verifier que les donnees sont compatibles avec $g\\approx9,8\\,m.s^{-2}$.
+3. Proposer deux sources d'incertitude.
+
+Point de verification :
+
+$$z(t)=\\frac12gt^2$$
+
+Pour $t=0,40\\,s$ :
+
+$$z\\approx0,5\\times9,81\\times0,16=0,785\\,m$$
+
+Sources : pointage, echelle, frottements, cadence video.
+
+## Exercice 13 : energie solaire et rendement
+
+Un panneau solaire recoit une puissance lumineuse $P_{lum}=850\\,W.m^{-2}$ sur une surface $S=1,60\\,m^2$. Il fournit une puissance electrique $P_e=245\\,W$.
+
+1. Calculer la puissance lumineuse recue.
+2. Calculer le rendement.
+3. Citer deux facteurs qui peuvent modifier la puissance recue.
+
+Correction :
+
+$$P_{recue}=P_{lum}S=1360\\,W$$
+
+$$\\eta=\\frac{P_e}{P_{recue}}\\times100\\approx18,0\\,\\%$$
+
+Facteurs : orientation, ensoleillement, temperature, ombrage.
+
+## Exercice 14 : onde, diffraction et incertitude
+
+On mesure une longueur d'onde par diffraction avec $a=0,20\\,mm$, $D=2,00\\,m$, $L=13,0\\,mm$.
+
+1. Calculer $\\lambda$.
+2. La valeur fabricant est $650\\,nm$. Calculer l'ecart relatif.
+3. Conclure.
+
+Correction :
+
+$$\\lambda\\approx a\\frac{L}{2D}=2,0\\times10^{-4}\\times\\frac{13,0\\times10^{-3}}{4,00}=6,50\\times10^{-7}\\,m$$
+
+Donc $\\lambda=650\\,nm$, ecart relatif nul avec les valeurs arrondies.
+
+## Exercice 15 : probleme mixte acide faible
+
+On prepare une solution d'acide methanoique $HCOOH$ de concentration initiale $C=2,0\\times10^{-2}\\,mol.L^{-1}$. Son pH vaut $2,70$.
+
+1. Calculer $[H_3O^+]$.
+2. Comparer a $C$.
+3. Dire si la transformation avec l'eau est totale ou limitee.
+4. Calculer le taux d'avancement final approximatif.
+
+Points de verification :
+
+$$[H_3O^+]=10^{-2,70}\\approx2,0\\times10^{-3}\\,mol.L^{-1}$$
+
+Comme $[H_3O^+]<C$, transformation limitee ; taux environ 10 %.
+
+## Exercice 16 : circuit RC et stockage d'energie
+
+Un condensateur $C=470\\,\\mu F$ est charge sous $U=12,0\\,V$ a travers une resistance $R=2,2\\,k\\Omega$.
+
+1. Calculer $\\tau$.
+2. Estimer le temps de charge quasi complete.
+3. Calculer l'energie stockee a la fin de la charge.
+
+Correction :
+
+$$\\tau=RC=2,2\\times10^3\\times470\\times10^{-6}\\approx1,03\\,s$$
+
+Charge quasi complete vers $5,2\\,s$.
+
+$$E=\\frac12CU^2=\\frac12\\times470\\times10^{-6}\\times12,0^2\\approx3,38\\times10^{-2}\\,J$$
+
+## Methode d'auto-correction des exercices type bac
+
+Apres chaque exercice, noter :
+
+| Critere | Question |
+|---|---|
+| Systeme | Ai-je defini ce qui est etudie ? |
+| Modele | Ai-je cite les hypotheses ? |
+| Formule | Ai-je donne conditions et unites ? |
+| Calcul | Les conversions sont-elles coherentes ? |
+| Conclusion | Ai-je repondu avec une phrase physique ? |
+
+Un exercice est vraiment maitrise seulement si Marine peut expliquer pourquoi la formule est applicable.
+
+## Exercice 17 : sujet mixte long
+
+Une boisson contient un acide faible note $AH$. On dilue la boisson 5 fois, puis on titre $V_A=20,0\\,mL$ de solution diluee par une solution de soude $C_B=0,100\\,mol.L^{-1}$. L'equivalence est obtenue a $V_E=9,60\\,mL$.
+
+1. Ecrire l'equation support du titrage.
+2. Determiner la concentration de $AH$ dans la solution diluee.
+3. En deduire la concentration dans la boisson.
+4. Expliquer pourquoi la dilution ne modifie pas la quantite de matiere prelevee apres pipetage, mais modifie la concentration.
+
+Correction courte :
+
+$$AH+HO^-\\rightarrow A^-+H_2O$$
+
+$$C_A=\\frac{C_BV_E}{V_A}=4,80\\times10^{-2}\\,mol.L^{-1}$$
+
+Dans la boisson : $C_0=5C_A=0,240\\,mol.L^{-1}$.
+
+## Exercice 18 : mecanique + energie + experience
+
+Un mobile descend une piste de hauteur $h=0,80\\,m$. Sa vitesse en bas, mesuree par video, vaut $v=3,4\\,m.s^{-1}$. La masse du mobile est $m=0,250\\,kg$.
+
+1. Calculer l'energie mecanique initiale.
+2. Calculer l'energie cinetique finale.
+3. Conclure sur les frottements.
+4. Citer deux sources d'incertitude de la mesure video.
+
+Points de verification : $E_i\\approx1,96\\,J$ ; $E_f\\approx1,45\\,J$ ; il y a dissipation.
+
+## Exercice 19 : ondes et capteur
+
+Un capteur ultrason mesure un echo. La duree aller-retour est $\\Delta t=12,0\\,ms$. La celerite du son dans l'air vaut $v=340\\,m.s^{-1}$.
+
+1. Calculer la distance aller-retour.
+2. En deduire la distance entre le capteur et l'obstacle.
+3. Pourquoi divise-t-on par deux ?
+
+Correction :
+
+$$d_{AR}=v\\Delta t=340\\times12,0\\times10^{-3}=4,08\\,m$$
+
+Distance obstacle : $2,04\\,m$.
+
+## Exercice 20 : strategie de choix
+
+Pour chaque exercice de cette fiche, classer le type de competence :
+
+- calcul direct ;
+- exploitation de modele ;
+- interpretation experimentale ;
+- probleme mixte ;
+- redaction qualitative.
+
+Marine doit refaire en priorite les exercices mixtes et experimentaux, car ce sont eux qui ressemblent le plus aux questions longues du bac.
+
+## Exercice 21 : controle de coherence
+
+Pour chaque resultat, dire s'il est plausible.
+
+1. Une concentration de solution aqueuse vaut $-0,20\\,mol.L^{-1}$.
+2. Un rendement de synthese vaut $145\\,\\%$.
+3. Une longueur d'onde visible vaut $6,5\\times10^{-7}\\,m$.
+4. Une constante de temps RC vaut $0,80\\,s$.
+5. Une probabilite experimentale en physique vaut $1,2$.
+
+Reponses :
+
+1. Impossible : une concentration est positive.
+2. Suspect : produit humide, impur ou erreur de calcul.
+3. Plausible : $650\\,nm$ correspond au rouge.
+4. Plausible si $R$ et $C$ sont coherents.
+5. Impossible pour une probabilite.
+
+## Exercice 22 : redaction qualitative
+
+Rediger une phrase de conclusion pour :
+
+1. un titrage dont l'equivalence est reperee par rupture de pente ;
+2. une chute dont l'energie mecanique diminue ;
+3. une diffraction dont la tache centrale s'elargit quand la fente diminue ;
+4. un circuit RC dont la charge est presque terminee a $5\\tau$.
+
+Objectif : s'entrainer a conclure sans refaire tout le calcul.

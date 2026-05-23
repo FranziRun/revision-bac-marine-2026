@@ -386,3 +386,46 @@ III. Il faut donc maintenir l'exigence de verite tout en pensant ses conditions 
 | 50 min | Rediger l'introduction sur conscience/liberte |
 | 50 min | Construire le plan sur la verite dangereuse |
 | 40 min | Reciter sans fiche les distinctions opinion/savoir, certitude/verite, science/croyance |
+
+## 13. Atelier supplementaire : construire des arguments sur la verite
+
+Pour chaque sujet sur la verite, Marine doit eviter deux simplifications : "la verite est toujours bonne" et "tout est relatif". Une bonne copie distingue les plans : verite logique, verite scientifique, sincerite morale, verite existentielle.
+
+### Sujet : Peut-on se passer de la verite ?
+
+Problematique possible : si l'illusion peut parfois rassurer ou simplifier l'action, peut-on vraiment vivre humainement sans exigence de verite, alors que l'erreur rend vulnerable a la manipulation et empeche de juger correctement ?
+
+Plan detaille :
+
+I. On semble parfois pouvoir se passer de la verite.
+- Certaines illusions protegent de souffrances immediates.
+- La vie quotidienne repose souvent sur des approximations utiles.
+- Pascal : le divertissement montre que l'homme fuit certaines verites.
+
+II. Mais l'absence de verite rend dependant.
+- Platon : rester dans l'apparence, c'est confondre ombres et reel.
+- Bachelard : l'opinion immediate pense mal.
+- Exemple : une fausse information medicale peut empecher une decision rationnelle.
+
+III. Il faut une verite humaine, methodique et responsable.
+- La verite n'est pas brutalite ; elle suppose methode, prudence et discussion.
+- Popper : accepter la critique rend le savoir plus solide.
+- La verite est une exigence de liberte intellectuelle.
+
+Conclusion possible : on peut vivre momentanement dans l'illusion, mais on ne peut pas se passer durablement de la verite sans perdre la possibilite de comprendre, d'agir et de juger.
+
+### Exercice de reformulation
+
+Transformer chaque formule vague en phrase de copie :
+
+1. "La science prouve tout."
+2. "Chacun a sa verite."
+3. "L'inconscient excuse nos actes."
+4. "La conscience sait tout."
+
+Corrections attendues :
+
+1. La science ne prouve pas tout ; elle produit des connaissances controlees dans un domaine determine.
+2. Il faut distinguer opinion personnelle et exigence de justification partageable.
+3. L'inconscient explique certaines conduites, mais ne supprime pas toute responsabilite.
+4. La conscience donne un acces a soi, mais cet acces reste partiel et parfois trompeur.

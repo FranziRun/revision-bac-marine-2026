@@ -138,3 +138,194 @@ Une balle lancee vers le haut ralentit, s'arrete instantanement, puis redescend.
 2. Expliquer pourquoi la vitesse peut etre nulle alors que l'acceleration ne l'est pas.
 
 Point de verification : acceleration toujours vers le bas si seul le poids agit.
+
+## 8. Cours approfondi : choisir entre Newton et energie
+
+Un probleme de mecanique peut souvent se traiter par deux voies. Il faut choisir la plus efficace.
+
+| Question posee | Methode souvent utile | Pourquoi |
+|---|---|---|
+| acceleration, equation horaire, force inconnue | Newton | relation directe entre forces et acceleration |
+| vitesse apres une chute, hauteur maximale, frottements | energie | evite parfois d'ecrire toute la trajectoire |
+| choc ou recul | quantite de mouvement | conservation possible pour un systeme isole |
+| trajectoire de projectile | equations horaires | separation horizontale/verticale |
+
+Avant de calculer, toujours ecrire :
+
+1. Systeme.
+2. Referentiel.
+3. Forces exterieures.
+4. Hypotheses : frottements negliges ou non, referentiel galileen, champ uniforme.
+5. Axe et sens positif.
+
+### Projection vectorielle
+
+La deuxieme loi est :
+
+$$\sum \vec{F}_{ext}=m\vec{a}$$
+
+Elle devient exploitable seulement apres projection. Exemple sur un axe vertical oriente vers le haut, pour une chute libre :
+
+$$\sum F_z=-mg=ma_z$$
+
+donc :
+
+$$a_z=-g$$
+
+Le signe vient du choix de l'axe. Changer d'axe ne change pas la physique, mais change l'ecriture.
+
+## 9. Projectile : modele complet
+
+Pour un projectile lance depuis l'origine avec une vitesse initiale $\vec{v_0}$ faisant un angle $\alpha$ avec l'horizontale, sans frottements :
+
+$$a_x=0$$
+
+$$a_z=-g$$
+
+Donc :
+
+$$v_x(t)=v_0\cos\alpha$$
+
+$$v_z(t)=v_0\sin\alpha-gt$$
+
+$$x(t)=v_0\cos\alpha\,t$$
+
+$$z(t)=v_0\sin\alpha\,t-\frac12gt^2$$
+
+Conditions : champ de pesanteur uniforme, frottements negliges, referentiel terrestre suppose galileen.
+
+Point cle : le mouvement horizontal est uniforme, le mouvement vertical est uniformement accelere.
+
+## 10. Energie mecanique et travail des forces
+
+Si l'energie mecanique varie, c'est qu'une force non conservative travaille, par exemple un frottement.
+
+On peut ecrire qualitativement :
+
+$$\Delta E_m = W_{\text{forces non conservatives}}$$
+
+Si les frottements dissipent de l'energie :
+
+$$E_{m,f}<E_{m,i}$$
+
+L'energie ne disparait pas : elle est transferee sous forme thermique, sonore, deformation, etc.
+
+### Pieges
+
+- La masse s'elimine parfois dans les chutes sans frottements, mais pas toujours.
+- Au sommet d'un projectile, seule la composante verticale de la vitesse est nulle ; la vitesse horizontale reste non nulle.
+- Une force perpendiculaire au deplacement ne travaille pas.
+- La reaction normale d'un support ne travaille pas si le mouvement est tangent au support.
+
+## 11. Exercices premium
+
+### Exercice 4 : projectile oblique
+
+Une balle est lancee depuis le sol avec $v_0=18,0\,m.s^{-1}$ et $\alpha=35^\circ$. On neglige les frottements.
+
+1. Ecrire les equations horaires $x(t)$ et $z(t)$.
+2. Determiner la date du sommet.
+3. Estimer la hauteur maximale.
+
+Indications :
+
+$$v_{0z}=v_0\sin\alpha$$
+
+Au sommet : $v_z=0$.
+
+Points de verification : $v_{0z}\approx10,3\,m.s^{-1}$ ; $t_s\approx1,05\,s$ ; $h_{max}\approx5,4\,m$.
+
+### Exercice 5 : plan incline
+
+Un solide de masse $m=2,0\,kg$ glisse sans frottement sur un plan incline d'angle $\alpha=20^\circ$.
+
+1. Faire le bilan des forces.
+2. Projeter la deuxieme loi selon l'axe du plan.
+3. Donner l'acceleration.
+
+Correction courte :
+
+Forces : poids $\vec{P}$ et reaction normale $\vec{R}$.
+
+Sur l'axe du plan :
+
+$$mg\sin\alpha=ma$$
+
+donc :
+
+$$a=g\sin\alpha\approx3,35\,m.s^{-2}$$
+
+### Exercice 6 : frottements par energie
+
+Un objet de masse $m=1,5\,kg$ part du repos a une hauteur $h=3,0\,m$. En bas, sa vitesse vaut $v=6,2\,m.s^{-1}$.
+
+1. Calculer $E_{m,i}$.
+2. Calculer $E_{m,f}$.
+3. En deduire l'energie dissipee par frottement.
+4. Si la distance parcourue sur la rampe vaut $L=5,0\,m$, estimer la force de frottement moyenne.
+
+Points de verification :
+
+$$E_{m,i}=mgh\approx44,1\,J$$
+
+$$E_{m,f}=\frac12mv^2\approx28,8\,J$$
+
+Energie dissipee $\approx15,3\,J$ ; force moyenne $\approx3,1\,N$.
+
+## 12. Experience : exploiter une video de chute
+
+Protocole :
+
+1. Filmer une balle en chute avec une regle visible pour l'echelle.
+2. Pointer la position du centre de la balle image par image.
+3. Relever $z(t)$.
+4. Modeliser par une fonction du type $z(t)=z_0+v_0t-\frac12gt^2$.
+5. Comparer la valeur obtenue de $g$ a $9,81\,m.s^{-2}$.
+
+Questions possibles :
+
+- Pourquoi placer une echelle dans le plan du mouvement ? Pour convertir pixels en metres.
+- Pourquoi pointer le centre de masse ? Pour suivre un point representatif du systeme.
+- Pourquoi les frottements peuvent-ils expliquer un ecart ? Le modele de chute libre les neglige.
+
+## 13. Routine de 4h pour le samedi 30 mai apres-midi
+
+| Temps | Travail | Livrable |
+|---:|---|---|
+| 35 min | Newton : systeme, referentiel, forces, projection | 3 bilans de forces |
+| 45 min | Projectile et equations horaires | 1 exercice complet |
+| 45 min | Energie mecanique et frottements | 2 bilans energetiques |
+| 55 min | Exercices 4 a 6 | Corrections annotees |
+| 25 min | Video/experience | Protocole explique |
+| 15 min | Auto-test formules | 8 formules avec unites |
+
+## 14. Questions de redaction type bac
+
+1. Pourquoi doit-on preciser le referentiel ?
+2. Pourquoi la deuxieme loi de Newton est-elle vectorielle ?
+3. Comment justifier que l'energie mecanique n'est pas conservee ?
+4. Pourquoi la masse disparait-elle dans certaines chutes sans frottements ?
+5. Comment expliquer qu'une vitesse soit nulle alors que l'acceleration ne l'est pas ?
+
+Reponses attendues :
+
+- Le mouvement depend du referentiel choisi.
+- Les forces et l'acceleration ont direction et sens ; il faut projeter.
+- Une force non conservative, comme un frottement, travaille et dissipe de l'energie.
+- Dans $mgh=\\frac12mv^2$, la masse est presente des deux cotes.
+- Au sommet d'une trajectoire verticale, la vitesse verticale s'annule mais le poids agit toujours.
+
+### Mini-exercice de synthese
+
+Un objet descend une rampe avec frottements. On connait $h$, $m$, $v_f$ et la longueur $L$ de la rampe.
+
+1. Ecrire l'energie mecanique initiale.
+2. Ecrire l'energie mecanique finale.
+3. Exprimer l'energie dissipee.
+4. Si on suppose un frottement moyen constant, exprimer $f$ en fonction de l'energie dissipee et de $L$.
+
+Point de verification :
+
+$$E_{diss}=mgh-\\frac12mv_f^2$$
+
+$$f\\approx\\frac{E_{diss}}{L}$$

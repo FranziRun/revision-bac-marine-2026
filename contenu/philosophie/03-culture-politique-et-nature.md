@@ -165,3 +165,201 @@ References : Aristote, Rousseau, Rawls.
 - III. Il agit socialement : promettre, ordonner, juger, instituer.
 
 References : Platon, Austin, Benveniste.
+
+## 8. Approfondissement premium : une fiche pour les sujets de culture et de politique
+
+Cette fiche rassemble beaucoup de notions, mais elles ont un point commun : elles interrogent la maniere dont l'humain sort de l'immediat naturel. L'homme ne se contente pas de vivre : il parle, fabrique, travaille, cree des oeuvres, institue des lois, celebre des rites, transforme son milieu. La question centrale devient donc : cette sortie de la nature est-elle une liberation ou une nouvelle dependance ?
+
+### Nature et culture : eviter les contresens
+
+La nature n'est pas seulement "les arbres et les animaux". En philosophie, elle peut designer :
+
+- ce qui existe sans intervention humaine ;
+- ce qui est inne, par opposition a ce qui est acquis ;
+- ce qui constitue l'essence d'une chose ;
+- ce qui sert parfois de norme : "c'est naturel, donc c'est bon".
+
+Le danger dans une copie est de confondre ces sens. Dire qu'une chose est naturelle ne prouve pas qu'elle est juste. La maladie est naturelle ; cela ne la rend pas desirable. Inversement, l'artifice n'est pas forcement mauvais : une paire de lunettes, un vaccin ou une loi sont artificiels, mais peuvent augmenter la liberte.
+
+Rousseau sert a critiquer les fausses naturalisations : certaines inegalites que l'on presente comme naturelles sont produites par la societe, la propriete, la comparaison et la recherche de prestige. Aristote permet de nuancer : l'homme n'est pas seulement arrache a la nature par la cite ; il accomplit aussi certaines potentialites naturelles par le langage, la loi et la vie politique.
+
+### Langage : penser, agir, dominer
+
+Le langage n'est jamais un simple transport d'informations. Il classe le reel. Nommer une situation "accident", "faute", "injustice" ou "crime" change deja la maniere de la comprendre. Une copie forte doit montrer cette puissance de nomination.
+
+Exemples classiques :
+
+- Dans un tribunal, les mots qualifient les faits et produisent des effets reels.
+- En politique, parler de "charges" ou de "solidarite" ne cadre pas l'impot de la meme maniere.
+- Dans une relation personnelle, une promesse n'est pas un constat : c'est un engagement.
+
+Platon permet de critiquer la rhetorique : les mots peuvent seduire sans instruire. Austin permet de montrer que certaines paroles accomplissent des actions. Benveniste est utile pour l'identite : dire "je" n'est pas seulement utiliser un mot, c'est se poser comme sujet parlant.
+
+### Travail et technique : transformer le monde, se transformer soi-meme
+
+Le travail a une dimension ambivalente. Il est contrainte parce qu'il exige effort, discipline, temps et parfois subordination. Mais il peut etre aussi formation : apprendre un geste, maitriser un outil, produire une oeuvre, cooperer avec d'autres.
+
+Hegel : le travail forme parce que le sujet apprend a differer son desir immediat, a passer par un effort, a inscrire son intention dans une matiere. Exemple : apprendre un instrument de musique ou un geste artisanal transforme la main, l'attention, la patience.
+
+Marx : le travail devient alienant quand le travailleur ne reconnait plus sa propre humanite dans ce qu'il produit, quand son activite est reduite a une force vendue, fragmentee, controlee. Exemple actuel : executer des taches repetitives dictees par un algorithme sans comprendre le sens global de l'activite.
+
+La technique, elle, pose le probleme des moyens et des fins. Elle augmente notre puissance, mais ne dit pas ce qu'il faut vouloir. On peut avoir des moyens tres efficaces au service de fins absurdes ou dangereuses. C'est la distinction essentielle : la technique repond au "comment ?", pas toujours au "pourquoi ?"
+
+### Art : imitation, revelation, experience
+
+Pour un sujet sur l'art, eviter deux simplifications : "l'art sert a faire beau" et "l'art ne sert a rien". L'art peut imiter, transformer, critiquer, consoler, choquer, faire voir.
+
+Platon est utile pour une premiere critique : l'art imitatif peut nous enfermer dans l'apparence. Mais Hegel permet de repondre : l'oeuvre n'est pas seulement apparence, elle rend sensible une idee. Kant apporte une autre voie : le jugement esthetique ne depend pas d'une utilite directe, ce qui libere l'art de la logique du rendement.
+
+Exemples solides :
+
+- `Guernica` de Picasso : l'oeuvre ne documente pas seulement la guerre, elle en fait sentir la violence.
+- Une tragedie grecque : elle donne forme a des conflits moraux et politiques.
+- La photographie de presse : elle peut informer, mais aussi cadrer et orienter l'emotion.
+
+### Religion : croire, savoir, faire communaute
+
+Une croyance religieuse ne se traite pas comme une hypothese scientifique ordinaire. Il faut distinguer :
+
+| Terme | Sens |
+|---|---|
+| Croire | Tenir pour vrai sans preuve contraignante, avec confiance ou engagement |
+| Savoir | Justifier par des raisons partageables et controlees |
+| Prouver | Etablir par demonstration ou verification |
+| Avoir foi | S'engager existentiellement dans une croyance |
+
+Marx permet d'analyser la fonction de consolation et de critique sociale : la religion console une souffrance reelle, mais peut detourner de sa transformation. Durkheim montre la dimension collective : la religion unit, separe le sacre du profane, organise rites et symboles. Pascal rappelle que la foi n'est pas une conclusion mathematique.
+
+### Etat et justice : le coeur des sujets politiques
+
+L'Etat est une puissance instituante : il fait la loi, rend la justice, organise la force publique. Mais la question philosophique est toujours celle de la legitimite. Une loi peut etre legale sans etre juste ; une desobeissance peut etre illegale mais moralement defendable.
+
+Hobbes montre pourquoi l'Etat est necessaire : sans pouvoir commun, chacun peut craindre la violence des autres. Rousseau montre que l'Etat n'est legitime que si la loi exprime l'interet commun. Rawls donne un outil moderne : penser la justice comme si l'on ignorait sa place sociale, afin de neutraliser les privileges.
+
+Exemples a maitriser :
+
+- L'impot progressif : tension entre egalite formelle et redistribution.
+- Les amenagements pour handicap : l'equite corrige une inegalite de situation.
+- La desobeissance civile : refuser une loi au nom d'une justice superieure, mais publiquement et en assumant la sanction.
+
+## 9. Citations et references incontournables
+
+| Notion | Auteur | Formule courte | Usage |
+|---|---|---|---|
+| Nature | Rousseau | "L'homme est ne libre..." | Interroger le passage de la nature a la societe |
+| Etat | Aristote | "Animal politique" | Montrer que la vie politique developpe l'humain |
+| Langage | Platon | Rhetorique/sophistique | Critiquer la persuasion sans verite |
+| Langage | Austin | "Dire, c'est faire" | Montrer la puissance performative de la parole |
+| Travail | Hegel | "Le travail forme" | Defendre le travail comme humanisation |
+| Travail | Marx | Alienation | Critiquer les conditions sociales du travail |
+| Technique | Descartes | "Comme maitres..." | Presenter le projet moderne de maitrise |
+| Technique | Heidegger | Arraisonnement | Critiquer la reduction du monde a un stock |
+| Art | Kant | "Plaisir desinteresse" | Distinguer beau et utile |
+| Justice | Aristote | Equite | Corriger l'egalite mecanique |
+| Justice | Rawls | Voile d'ignorance | Penser l'impartialite |
+
+## 10. Exercices de copie
+
+### Exercice 1 : exemples polyvalents
+
+Pour chaque exemple, indiquer au moins trois notions utilisables.
+
+1. Un algorithme de recommandation decide les contenus visibles par un utilisateur.
+2. Un musee expose une oeuvre choquante qui critique la guerre.
+3. Une loi donne un temps supplementaire a certains candidats en situation de handicap.
+4. Un travailleur execute des micro-taches controlees par une plateforme.
+5. Une ceremonie religieuse rassemble une communaute apres un drame.
+
+Pistes :
+
+1. technique, langage, verite, liberte ;
+2. art, Etat, justice, verite ;
+3. justice, Etat, egalite/equite ;
+4. travail, technique, liberte, alienation ;
+5. religion, culture, langage, bonheur.
+
+### Exercice 2 : problematiser
+
+Sujet : **La nature est-elle un modele ?**
+
+Problematique possible : "Si la nature semble offrir un ordre anterieur aux artifices humains, peut-elle pour autant servir de norme morale et politique, alors que ce qui est naturel n'est pas toujours juste ni desirable ?"
+
+Plan possible :
+
+I. La nature peut sembler modele d'ordre et de limite.
+- Elle precede les conventions humaines.
+- Elle rappelle des dependances reelles : corps, milieu, equilibres ecologiques.
+- Exemple : l'ecologie critique l'illusion d'une domination illimitee.
+
+II. Mais transformer la nature en norme peut etre dangereux.
+- Le naturel n'est pas automatiquement le juste.
+- Rousseau : beaucoup d'inegalites dites naturelles sont sociales.
+- Exemple : justifier des roles sociaux par la nature peut masquer une domination.
+
+III. La nature n'est pas un modele a copier, mais une condition a penser.
+- La culture doit reconnaitre ses limites naturelles sans renoncer a la justice.
+- La technique doit etre orientee par une responsabilite.
+- Le modele n'est pas la nature brute, mais un rapport mesure a elle.
+
+### Exercice 3 : sujet politique complet
+
+Sujet : **L'Etat garantit-il la justice ?**
+
+Introduction a completer :
+
+"On attend souvent de l'Etat qu'il fasse respecter la justice : il etablit les lois, protege les droits, sanctionne les violences et organise la vie commune. Sans institution publique, chacun risquerait de defendre son interet par sa propre force. Pourtant, l'Etat peut aussi produire ou maintenir l'injustice lorsqu'il sert un groupe, applique des lois inegales ou confond legalite et legitimite. Il faut donc se demander..."
+
+A faire :
+
+- finir l'introduction ;
+- construire trois parties ;
+- placer Hobbes, Rousseau et Rawls ;
+- trouver un exemple d'injustice legale.
+
+## 11. Routine de 4h pour le bloc du dimanche 31 mai
+
+| Temps | Travail | Livrable |
+|---:|---|---|
+| 35 min | Relire nature/culture, langage et technique | 8 distinctions propres |
+| 45 min | Apprendre 8 references auteur/idee | Cartes memoire |
+| 50 min | Faire l'exercice des exemples polyvalents | 5 exemples classes |
+| 1h10 | Traiter "La technique nous rend-elle plus libres ?" | Plan detaille avec transitions |
+| 25 min | Rediger une conclusion sur Etat/justice | Conclusion de 8-10 lignes |
+| 15 min | Auto-test oral | 6 notions expliquees sans fiche |
+
+## 12. Synthese finale : exemples transversaux prets pour la copie
+
+### Le smartphone
+
+Notions : technique, langage, bonheur, liberte, temps, verite.
+
+Usage : il montre que la technique augmente la puissance d'agir, mais peut aussi capter l'attention, accelerer le temps vecu, modifier le langage et exposer a la desinformation. Il permet de nuancer un sujet sur la technique : elle n'est ni bonne ni mauvaise en elle-meme, elle depend des usages et des finalites.
+
+### Le tribunal
+
+Notions : langage, Etat, justice, verite, devoir.
+
+Usage : dans un tribunal, les mots ne decrivent pas seulement ; ils qualifient juridiquement les faits. Dire "coupable" ou "non coupable" produit des effets reels. L'exemple montre que le langage agit et que la justice suppose une institution.
+
+### L'oeuvre commemorative
+
+Notions : art, histoire, Etat, verite, religion parfois.
+
+Usage : une oeuvre commemorative ne remplace pas un document historique, mais elle donne forme a une memoire collective. Elle permet de montrer que l'art peut faire penser le reel autrement qu'une preuve scientifique.
+
+### Le parc naturel protege
+
+Notions : nature, Etat, justice, technique.
+
+Usage : proteger un espace naturel est deja une action culturelle et politique. La nature n'est pas seulement ce qui echappe a l'homme ; elle devient aussi ce dont l'homme doit repondre.
+
+## 13. Mini-sujets a traiter en 20 minutes
+
+Pour chacun : problematique + plan en trois parties + deux exemples.
+
+1. La culture nous eloigne-t-elle de la nature ?
+2. Le langage peut-il etre violent ?
+3. Le travail donne-t-il une valeur a l'existence ?
+4. L'art doit-il servir a quelque chose ?
+5. La religion est-elle seulement une affaire privee ?
+6. Une loi injuste est-elle encore une loi ?

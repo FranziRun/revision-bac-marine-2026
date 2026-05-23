@@ -173,3 +173,189 @@ Reponse attendue : reduire l'effet des erreurs aleatoires, estimer une incertitu
 Pourquoi un protocole doit-il isoler une seule variable ?
 
 Reponse attendue : pour attribuer l'effet observe a cette variable et non a un facteur parasite.
+
+## 10. Methode premium : rediger une reponse experimentale
+
+Une reponse experimentale doit toujours relier observation, mesure et modele.
+
+Structure simple :
+
+1. **J'observe/je mesure** : valeur, tendance, courbe.
+2. **J'utilise le modele** : formule, relation, proportionnalite.
+3. **Je conclus** : compatibilite, valeur estimee, limite.
+
+Exemple :
+
+> On lit sur la courbe que $u_C$ atteint $0,63E$ vers $0,47\\,s$. Or, pour la charge d'un condensateur dans un circuit RC, cette date correspond a la constante de temps $\\tau$. On en deduit donc $\\tau\\approx0,47\\,s$.
+
+## 11. Incertitudes : aller plus loin sans se perdre
+
+Au bac, on attend surtout un raisonnement qualitatif rigoureux.
+
+### Ecart relatif
+
+$$\\epsilon=\\frac{|x_{exp}-x_{ref}|}{x_{ref}}\\times100$$
+
+Interpretation :
+
+- si $\\epsilon$ est faible, le resultat est proche de la reference ;
+- s'il est eleve, chercher erreur de protocole, incertitude dominante ou limite du modele.
+
+### Compatibilite
+
+Si on donne :
+
+$$x_1=x_{mes,1}\\pm u(x_1)$$
+
+et :
+
+$$x_2=x_{mes,2}\\pm u(x_2)$$
+
+on compare les intervalles. S'ils se recouvrent, les valeurs peuvent etre compatibles. S'ils ne se recouvrent pas, l'ecart est significatif au regard des incertitudes annoncees.
+
+Phrase prete :
+
+> Les intervalles de valeurs compatibles se recouvrent ; on ne peut donc pas affirmer que les deux valeurs sont differentes compte tenu des incertitudes.
+
+## 12. Protocoles experimentaux a savoir expliquer
+
+### Determiner une concentration par titrage conductimetrique
+
+Etapes :
+
+1. Prelever un volume precis de solution titree avec une pipette jaugee.
+2. Placer dans un becher avec une sonde conductimetrique.
+3. Remplir la burette avec la solution titrante.
+4. Verser progressivement et relever la conductivite.
+5. Tracer $\\sigma=f(V)$.
+6. Reperer l'equivalence par intersection de deux portions de droites.
+7. Calculer la concentration avec la stoechiometrie.
+
+Questions pieges :
+
+- Pourquoi ajouter de l'eau distillee dans le becher ne change-t-il pas la quantite titree ? Parce qu'on dilue, mais on ne modifie pas la quantite de matiere de l'espece prelevee.
+- Pourquoi rincer la burette avec la solution titrante ? Pour eviter une dilution par l'eau residuelle.
+
+### Determiner une vitesse par video
+
+Pour des positions $M_i$ separees par un intervalle de temps $\\Delta t$ :
+
+$$v_i\\approx\\frac{M_{i-1}M_{i+1}}{2\\Delta t}$$
+
+Si on demande une acceleration, on compare les vecteurs vitesse. Une acceleration non nulle correspond a une variation de direction, de valeur, ou des deux.
+
+### Etalonner un capteur
+
+Un capteur n'est utile que si son signal est relie a une grandeur connue. L'etalonnage permet de construire cette relation.
+
+Exemple :
+
+$$U=aT+b$$
+
+La sensibilite du capteur est la pente $a$ : plus $a$ est grand, plus une petite variation de temperature produit une variation de tension visible.
+
+## 13. Exercices experimentaux
+
+### Exercice 4 : compatibilite
+
+Une experience donne :
+
+$$g_{exp}=9,6\\pm0,3\\,m.s^{-2}$$
+
+La valeur de reference est :
+
+$$g_{ref}=9,81\\,m.s^{-2}$$
+
+1. Donner l'intervalle experimental.
+2. Dire si la valeur de reference est compatible.
+3. Proposer une source d'ecart.
+
+Correction : intervalle $[9,3;9,9]$ ; $9,81$ appartient a l'intervalle, donc compatible ; frottements, pointage video, echelle.
+
+### Exercice 5 : pente et unite
+
+On trace $n$ en mol en fonction du volume $V$ en L. La droite a pour pente $a=0,150$.
+
+1. Quelle est l'unite de la pente ?
+2. Quelle grandeur physique represente-t-elle si $n=CV$ ?
+3. Comment utiliser cette pente pour determiner une concentration ?
+
+Points de verification : mol.L$^{-1}$ ; concentration ; $C=a$.
+
+### Exercice 6 : protocole a critiquer
+
+Un eleve veut mesurer la longueur d'onde d'un laser par diffraction. Il place l'ecran "assez loin", ne mesure pas la largeur de la fente, et mesure la tache centrale a l'oeil sans regle precise.
+
+1. Identifier trois faiblesses du protocole.
+2. Proposer trois ameliorations.
+3. Dire quelle relation sera utilisee.
+
+Pistes : mesurer $D$, connaitre $a$, utiliser une regle ou logiciel, aligner le montage, repeter la mesure.
+
+## 14. Mini-sujets ECE
+
+### Sujet ECE 1 : verifier une loi de proportionnalite
+
+Objectif : verifier que la periode $T$ d'un signal est l'inverse de la frequence $f$.
+
+Travail :
+
+- calculer $1/f$ ;
+- comparer a $T$ ;
+- tracer si necessaire $T=f(1/f)$ ;
+- conclure sur la proportionnalite.
+
+### Sujet ECE 2 : concentration d'une solution coloree
+
+Objectif : determiner une concentration par etalonnage.
+
+Travail :
+
+- mesurer l'absorbance de solutions etalons ;
+- tracer $A=f(C)$ ;
+- utiliser la droite d'etalonnage ;
+- discuter la dilution si l'absorbance inconnue sort de la gamme.
+
+### Sujet ECE 3 : frottements sur une rampe
+
+Objectif : montrer que l'energie mecanique n'est pas conservee.
+
+Travail :
+
+- mesurer hauteur initiale et vitesse finale ;
+- calculer $E_{m,i}$ et $E_{m,f}$ ;
+- conclure sur l'energie dissipee ;
+- proposer une cause experimentale.
+
+## 15. Routine de 4h pour le mardi 9 juin apres-midi
+
+| Temps | Travail | Livrable |
+|---:|---|---|
+| 35 min | Incertitudes et compatibilite | 4 phrases propres |
+| 40 min | Graphiques : pente, origine, modele | 3 lectures |
+| 45 min | Protocoles titrage/diffraction/RC | 3 protocoles resumes |
+| 45 min | Exercices 4 a 6 | Corrections annotees |
+| 40 min | Mini-sujets ECE | 2 plans experimentaux |
+| 35 min | Fiche erreurs experimentales | Liste personnelle |
+
+## 16. Banque de phrases pour conclure une experience
+
+- "La valeur experimentale est compatible avec la valeur de reference car celle-ci appartient a l'intervalle d'incertitude."
+- "L'ecart observe peut s'expliquer par un biais de mesure, une lecture graphique approximative ou une limite du modele."
+- "La courbe obtenue est proche d'une droite passant par l'origine, ce qui valide le modele de proportionnalite dans les incertitudes."
+- "La pente de la droite represente la grandeur cherchee ; son unite se deduit du rapport des unites des axes."
+- "Repeter la mesure permet d'estimer la dispersion et de reduire l'influence d'erreurs aleatoires."
+
+## 17. Exercice final : choisir le bon protocole
+
+Associer la situation au protocole.
+
+| Situation | Protocole attendu |
+|---|---|
+| Determiner une concentration inconnue | titrage ou etalonnage |
+| Determiner une longueur d'onde | diffraction |
+| Verifier une loi d'Ohm | caracteristique $U=f(I)$ |
+| Determiner une constante de temps | acquisition de charge/decharge RC |
+| Mesurer une acceleration | video ou chronophotographie |
+
+Pour chaque ligne, Marine doit savoir nommer la grandeur mesuree, la formule exploitee et une source d'incertitude.

@@ -144,3 +144,174 @@ Un suivi donne $x_f = 8,0\\,mmol$. On lit sur la courbe que $x=4,0\\,mmol$ est a
 2. Que devient approximativement $t_{1/2}$ si la temperature augmente fortement ?
 
 Points de verification : $t_{1/2}=120\\,s$ ; il diminue si la reaction est acceleree.
+
+## 8. Cours approfondi : acide faible, base faible et predominance
+
+Un couple acide-base $AH/A^-$ est caracterise par sa constante $K_a$. Plus $K_a$ est grand, plus l'acide cede facilement son proton a l'eau. Comme les valeurs de $K_a$ sont souvent tres petites, on utilise $pK_a$ :
+
+$$pK_a=-\log K_a$$
+
+Plus le $pK_a$ est petit, plus l'acide est fort. Pour comparer deux couples, il faut toujours regarder le $pK_a$ dans le bon sens.
+
+### Relation entre pH et predominance
+
+Pour le couple $AH/A^-$ :
+
+- si $pH<pK_a$, la forme acide $AH$ predomine ;
+- si $pH=pK_a$, les deux formes ont des concentrations egales ;
+- si $pH>pK_a$, la forme basique $A^-$ predomine.
+
+La relation de Henderson-Hasselbalch se lit qualitativement :
+
+$$pH=pK_a+\log\left(\frac{[A^-]}{[AH]}\right)$$
+
+Si le rapport $\frac{[A^-]}{[AH]}$ vaut $10$, alors $pH=pK_a+1$. Si le rapport vaut $0,1$, alors $pH=pK_a-1$.
+
+### Erreurs classiques
+
+| Erreur | Pourquoi c'est faux | Reflexe |
+|---|---|---|
+| Dire qu'a $pH=pK_a$ il y a neutralite | Non, neutralite signifie $pH=7$ a $25^\circ C$ | $pH=pK_a$ signifie $[AH]=[A^-]$ |
+| Confondre acide fort et solution concentree | La force depend de la reaction avec l'eau, pas de la concentration | Distinguer force et concentration |
+| Utiliser Henderson partout | La relation suppose les deux formes presentes | Verifier le contexte |
+| Oublier les volumes en litres | $C$ est souvent en mol.L$^{-1}$ | Convertir les mL en L si besoin |
+
+## 9. Titrage : methode complete de redaction
+
+Un titrage de bac doit etre redige comme un raisonnement, pas comme une formule jetee.
+
+1. Identifier l'espece titree et l'espece titrante.
+2. Ecrire l'equation support.
+3. Verifier que la reaction est rapide, totale et unique.
+4. Definir l'equivalence : changement de reactif limitant.
+5. Ecrire la relation stoechiometrique.
+6. Remplacer par $n=CV$.
+7. Calculer avec des volumes coherents.
+8. Donner l'unite et un nombre de chiffres significatifs raisonnable.
+
+### Exemple general
+
+Pour :
+
+$$aA+bB\rightarrow produits$$
+
+si $A$ est titree et $B$ titrante, a l'equivalence :
+
+$$\frac{n_A}{a}=\frac{n_B}{b}$$
+
+donc :
+
+$$\frac{C_A V_A}{a}=\frac{C_B V_E}{b}$$
+
+Attention : si les coefficients ne sont pas 1 et 1, on ne peut pas ecrire directement $C_AV_A=C_BV_E$.
+
+### Exploiter une courbe pH-metrique
+
+Pour une courbe $pH=f(V)$ :
+
+- avant l'equivalence, l'espece titree est en exces ;
+- autour de l'equivalence, le pH varie fortement ;
+- apres l'equivalence, l'espece titrante est en exces.
+
+Methodes de reperage :
+
+- methode des tangentes paralleles ;
+- maximum de la derivee $\frac{dpH}{dV}$ ;
+- lecture du saut de pH si l'exercice reste qualitatif.
+
+## 10. Cinetique : aller au-dela de $t_{1/2}$
+
+La vitesse volumique de disparition ou d'apparition est reliee a la pente d'une courbe. Si on suit l'avancement $x(t)$, la vitesse de reaction diminue souvent car les reactifs sont consommes.
+
+Pour une courbe $x=f(t)$ :
+
+- la pente de la tangente donne la vitesse instantanee d'evolution de $x$ ;
+- au debut, la pente est souvent forte ;
+- a la fin, la courbe se stabilise vers $x_f$.
+
+Facteurs :
+
+| Facteur | Effet attendu | Explication |
+|---|---|---|
+| Temperature plus elevee | reaction plus rapide | chocs plus efficaces |
+| Concentration plus grande | reaction plus rapide | chocs plus frequents |
+| Catalyseur | reaction plus rapide | chemin reactionnel plus favorable |
+| Surface de contact plus grande | reaction plus rapide | plus de contact entre reactifs |
+
+Un catalyseur ne modifie pas l'etat final d'equilibre ; il permet seulement de l'atteindre plus vite.
+
+## 11. Exercices experimentaux
+
+### Exercice 4 : choix d'un indicateur colore
+
+On titre un acide faible par une base forte. Le saut de pH autour de l'equivalence va de $pH=7,8$ a $pH=10,5$.
+
+Indicateurs disponibles :
+
+| Indicateur | Zone de virage |
+|---|---|
+| Helianthine | 3,1 - 4,4 |
+| Bleu de bromothymol | 6,0 - 7,6 |
+| Phenolphtaleine | 8,2 - 10,0 |
+
+Questions :
+
+1. Quel indicateur choisir ?
+2. Pourquoi les deux autres sont-ils moins adaptes ?
+3. Quelle erreur experimentale apparait si l'indicateur vire trop tot ?
+
+Correction courte : phenolphtaleine, car sa zone de virage est dans le saut de pH ; un virage trop tot sous-estime $V_E$.
+
+### Exercice 5 : cinetique par conductimetrie
+
+Une reaction produit des ions en solution. On mesure la conductivite $\sigma(t)$ et on observe qu'elle augmente puis atteint un palier.
+
+1. Pourquoi la conductivite augmente-t-elle ?
+2. Que signifie le palier ?
+3. Comment determiner un temps de demi-reaction a partir de $\sigma(t)$ ?
+
+Points de verification : production d'ions ; etat final atteint ; lire le temps pour lequel $\sigma$ a parcouru la moitie de sa variation totale.
+
+### Exercice 6 : titrage avec coefficients
+
+On titre $V_A=15,0\,mL$ d'une solution de $H_2O_2$ par une solution de permanganate $MnO_4^-$ de concentration $C_B=2,00\times10^{-2}\,mol.L^{-1}$. En milieu acide :
+
+$$2MnO_4^-+5H_2O_2+6H^+\rightarrow2Mn^{2+}+5O_2+8H_2O$$
+
+L'equivalence est obtenue pour $V_E=18,4\,mL$.
+
+1. Ecrire la relation stoechiometrique a l'equivalence.
+2. Calculer $C_A$.
+
+Correction guidee :
+
+$$\frac{n(MnO_4^-)}{2}=\frac{n(H_2O_2)}{5}$$
+
+donc :
+
+$$\frac{C_BV_E}{2}=\frac{C_AV_A}{5}$$
+
+$$C_A=\frac{5C_BV_E}{2V_A}$$
+
+Resultat : $C_A\approx6,13\times10^{-2}\,mol.L^{-1}$.
+
+## 12. Routine de 4h pour le mercredi 27 mai apres-midi
+
+| Temps | Travail | Livrable |
+|---:|---|---|
+| 35 min | Refaire pH, $pK_a$, predominance | 8 questions flash |
+| 50 min | Titrage : methode complete + coefficients | 2 relations d'equivalence |
+| 45 min | Courbes pH/conductimetrie/cinetique | 3 lectures graphiques |
+| 1h10 | Exercices 4 a 6 | Corrections annotees |
+| 25 min | Fiche erreurs classiques | 6 pieges personnels |
+| 15 min | Memorisation active | Formules sans regarder |
+
+## 13. Auto-test final
+
+1. Que signifie $pH=pK_a$ pour un couple $AH/A^-$ ?
+2. Pourquoi une reaction lente peut-elle etre totale ?
+3. Pourquoi un catalyseur ne change-t-il pas l'etat final ?
+4. Quelle phrase definit l'equivalence ?
+5. Quelle grandeur lit-on pour determiner $t_{1/2}$ ?
+
+Reponses : concentrations egales des deux formes ; rapidite et avancement final sont deux questions differentes ; il accelere les deux sens de l'evolution sans modifier l'equilibre ; les reactifs sont introduits dans les proportions stoechiometriques ; la date ou l'avancement atteint la moitie de sa valeur finale.

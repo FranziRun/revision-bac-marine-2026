@@ -76,3 +76,106 @@ Le contenu est termine pour une version premium si :
 5. Les annales maths restent strictement des sujets authentiques.
 
 Etat actuel : **contenu premium pret**, sous reserve de l'ajout manuel ou telechargement ulterieur des PDF d'annales maths.
+
+## Controle premium apres enrichissement
+
+Les fiches enrichies doivent etre relues avec quatre criteres : richesse, exactitude, utilisabilite et affichage.
+
+### Philosophie
+
+Verifier :
+
+- chaque notion officielle apparait dans au moins une fiche ;
+- chaque grande fiche contient definitions, tensions, auteurs, exemples et exercices ;
+- les citations sont courtes et attribuees ;
+- les sujets corriges contiennent introduction, problematique, plan et conclusion ;
+- les exercices demandent une production active, pas seulement une lecture.
+
+Questions de controle :
+
+1. Marine peut-elle construire une introduction apres lecture ?
+2. Peut-elle associer chaque auteur a une idee claire ?
+3. Les exemples sont-ils assez concrets pour le jour de l'examen ?
+4. Les plans evitent-ils le simple oui/non ?
+
+### Physique-chimie
+
+Verifier :
+
+- chaque grand theme du programme est represente ;
+- les formules ont leurs unites et conditions ;
+- les exercices couvrent automatismes, problemes mixtes et experiences ;
+- les corrections structurantes donnent la methode ;
+- les protocoles mentionnent sources d'erreur et exploitation des mesures.
+
+Questions de controle :
+
+1. Une formule est-elle toujours reliee a son domaine d'application ?
+2. Les conversions d'unites sont-elles explicites quand elles sont piegeuses ?
+3. Les exercices restent-ils niveau terminale ?
+4. Les experiences demandent-elles observation, modele et conclusion ?
+
+### Mathematiques
+
+Verifier :
+
+- aucun sujet original n'a ete cree ;
+- les PDF locaux sont bien des annales recentes ;
+- les fiches expliquent seulement comment exploiter les sujets ;
+- la couverture du programme est suivie par grille ;
+- la selection du sujet de reserve depend des lacunes.
+
+### Affichage dans le site
+
+Verifier :
+
+- ouverture de chaque fiche ;
+- rendu des tableaux ;
+- rendu des formules LaTeX ;
+- lisibilite des blocs de code Markdown ;
+- bouton d'impression visible dans le lecteur ;
+- liens PDF fonctionnels pour les annales.
+
+## Checklist finale
+
+| Point | Statut |
+|---|---|
+| Fiches du 23-24 mai enrichies | OK |
+| Fiches philosophie restantes enrichies | A verifier |
+| Fiches physique-chimie restantes enrichies | A verifier |
+| Fiches maths sans sujets originaux | A verifier |
+| Formules LaTeX equilibrees | A verifier |
+| Planning relie aux fiches | A verifier |
+| Site affichable localement | A verifier |
+| Commit cree | A verifier |
+
+## Validation de contenu avant publication
+
+Avant de pousser sur GitHub, verifier un echantillon :
+
+1. Une fiche philosophie longue.
+2. Une fiche physique-chimie avec beaucoup de formules.
+3. Une fiche mathematiques avec liens PDF.
+4. Une fiche transversale.
+
+Pour chaque fiche :
+
+- le titre s'affiche ;
+- les tableaux restent lisibles ;
+- les formules ne montrent pas de delimitateurs casses ;
+- les exercices sont bien separes du cours ;
+- le bouton d'impression reste disponible ;
+- la fiche correspond au planning.
+
+## Critere "premium"
+
+Une fiche est consideree premium si elle contient au moins :
+
+- du cours ou des definitions ;
+- des distinctions ou conditions d'application ;
+- des exemples ou phenomenes expliques ;
+- des exercices ou sujets d'entrainement ;
+- une methode de travail ou routine ;
+- des erreurs classiques.
+
+Si une fiche ne remplit pas ces criteres, elle doit etre enrichie avant d'etre consideree comme terminee.

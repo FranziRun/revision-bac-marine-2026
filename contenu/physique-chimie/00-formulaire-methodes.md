@@ -423,3 +423,7 @@ Sources d'incertitude : mesure de $L$, alignement du laser, largeur reelle de la
 | 45 min | Faire exercices 3 et 4 |
 | 50 min | Faire le probleme mixte diffraction |
 | 20 min | Ecrire une fiche finale : 10 formules, unites, conditions |
+
+## 15. Dernier reflexe transversal
+
+Avant toute application numerique, Marine doit pouvoir dire : systeme, modele, formule, unites, conclusion. Cette phrase suffit souvent a eviter les erreurs les plus couteuses.
