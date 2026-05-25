@@ -1,5 +1,5 @@
 {
-  "updated": "2026-05-23",
+  "updated": "2026-05-25",
   "source_priority": ["APMEP", "Eduscol"],
   "note": "Les PDF locaux sont des sujets d'annales de specialite mathematiques terminale generale. Les liens APMEP sont conserves pour tracabilite.",
   "items": [
@@ -29,6 +29,15 @@
       "date_epreuve": "2025-06-11",
       "source_page": "https://www.apmep.fr/Annee-2025",
       "source_pdf": "https://www.apmep.fr/IMG/pdf/Asie_spe_J1_11_06_2025_DV.pdf"
+    },
+    {
+      "file": "2026-amerique-nord-j2.pdf",
+      "session": 2026,
+      "centre": "Amerique du Nord",
+      "jour": "J2",
+      "date_epreuve": "2026-05-21",
+      "source_page": "https://www.sujetdebac.fr/",
+      "source_pdf": "https://www.sujetdebac.fr/annales-pdf/2026/spe-mathematiques-2026-amerique-nord-2-sujet-officiel.pdf"
     },
     {
       "file": "2025-amerique-nord-j1.pdf",

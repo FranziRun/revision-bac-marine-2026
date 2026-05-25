@@ -19,7 +19,7 @@ Les PDF locaux sont :
 1. `annales-maths/2025-metropole-sujet-1.pdf`
 2. `annales-maths/2025-metropole-sujet-2.pdf`
 3. `annales-maths/2025-asie-sujet-1.pdf`
-4. `annales-maths/2025-amerique-nord-j1.pdf`
+4. `annales-maths/2026-amerique-nord-j2.pdf`
 5. `annales-maths/2025-amerique-nord-j2.pdf`
 6. `annales-maths/2024-metropole-sujet-1.pdf`
 7. `annales-maths/2024-metropole-sujet-2.pdf`
@@ -52,7 +52,7 @@ Cette matrice vient de l'extraction texte des PDF. A confirmer rapidement a l'ou
 | Exponentielle | forte | fonctions, equations differentielles |
 | Logarithme | forte | domaines, limites, suites avec ln |
 | Primitives / aires | moyenne a forte | surtout 2025 M1, 2025 AN, 2024 Asie |
-| Equations differentielles | forte | 2025 M1/M2, 2025 AN J1, 2024 M1/M2 |
+| Equations differentielles | forte | 2025 M1/M2, 2024 M1/M2 |
 | Probabilites conditionnelles | tres forte | arbres, conditionnement |
 | Loi binomiale | tres forte | presque tous les sujets |
 | Variables aleatoires | tres forte | esperance, variance, sommes |

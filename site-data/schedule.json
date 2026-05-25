@@ -261,10 +261,10 @@
           "id": "b21",
           "slot": "Matin",
           "subject": "mathematiques",
-          "title": "Annale 2025 Amerique du Nord J1",
+          "title": "Annale 2026 Amerique du Nord J2",
           "contentId": "math-annales",
-          "pdf": "annales-maths/2025-amerique-nord-j1.pdf",
-          "goal": "Travailler suites, probabilites, geometrie et analyse.",
+          "pdf": "annales-maths/2026-amerique-nord-j2.pdf",
+          "goal": "Travailler probabilites, suites, fonctions, geometrie dans l'espace et integrales.",
           "deliverable": "Chapitre le plus faible identifie."
         },
         {
