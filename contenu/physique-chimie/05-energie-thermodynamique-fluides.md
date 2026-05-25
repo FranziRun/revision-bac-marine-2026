@@ -301,3 +301,87 @@ $$P_1V_1=P_2V_2$$
 $$P_2=\\frac{P_1V_1}{V_2}=2,5\\times10^5\\,Pa$$
 
 La pression augmente car le volume diminue a temperature et quantite de matiere constantes.
+
+## 15. Approfondissement : changements d'etat
+
+La formule $Q=mc\Delta T$ ne s'applique que lorsque la temperature change sans changement d'etat. Lors d'un changement d'etat, la temperature peut rester constante pendant que le systeme recoit ou cede de l'energie.
+
+On utilise alors une energie de changement d'etat :
+
+$$Q=mL$$
+
+avec :
+
+- $Q$ en J ;
+- $m$ en kg ;
+- $L$ en J.kg$^{-1}$.
+
+Exemple : faire fondre de la glace a $0^\circ C$ demande de l'energie sans augmenter immediatement sa temperature.
+
+### Exercice avance 7 : glace dans l'eau
+
+On introduit $m_g=20,0\,g$ de glace a $0^\circ C$ dans $m_e=200\,g$ d'eau a $25,0^\circ C$. On donne $L_f=3,34\times10^5\,J.kg^{-1}$ et $c_e=4180\,J.kg^{-1}.K^{-1}$.
+
+1. Calculer l'energie necessaire pour faire fondre toute la glace.
+2. Calculer l'energie que l'eau chaude peut ceder si elle refroidit jusqu'a $0^\circ C$.
+3. Toute la glace fond-elle ?
+
+Correction :
+
+$$Q_f=m_gL_f=0,0200\times3,34\times10^5=6,68\times10^3\,J$$
+
+$$Q_e=m_ec_e\Delta T=0,200\times4180\times25,0=2,09\times10^4\,J$$
+
+L'eau peut fournir plus que l'energie de fusion : toute la glace fond.
+
+## 16. Machines thermiques : rendement
+
+Un convertisseur d'energie ne transforme jamais toute l'energie recue en energie utile. Le rendement est :
+
+$$\eta=\frac{E_{utile}}{E_{recue}}$$
+
+ou, avec des puissances :
+
+$$\eta=\frac{P_{utile}}{P_{recue}}$$
+
+Il est sans unite et souvent exprime en pourcentage.
+
+### Exercice avance 8 : moteur
+
+Un moteur recoit une puissance thermique $P_{recue}=12\,kW$ et fournit une puissance mecanique utile $P_u=3,6\,kW$.
+
+1. Calculer le rendement.
+2. Calculer la puissance perdue.
+3. Sous quelle forme l'energie perdue peut-elle etre evacuee ?
+
+Correction :
+
+$$\eta=\frac{3,6}{12}=0,30=30\,\%$$
+
+Puissance perdue : $8,4\,kW$, principalement sous forme thermique et sonore.
+
+## 17. Fluides : pression hydrostatique
+
+Dans un liquide au repos, la pression augmente avec la profondeur :
+
+$$P=P_0+\rho g h$$
+
+avec $h$ la profondeur sous la surface.
+
+Cette relation n'est pas Bernoulli : elle concerne un fluide au repos. Elle explique pourquoi la pression est plus grande au fond d'une piscine qu'a la surface.
+
+### Exercice avance 9 : plongee
+
+Un plongeur se trouve a $h=12\,m$ sous la surface de l'eau. On prend $\rho=1000\,kg.m^{-3}$ et $P_0=1,0\times10^5\,Pa$.
+
+1. Calculer la surpression due a l'eau.
+2. Calculer la pression totale.
+3. Comparer a la pression atmospherique.
+
+Correction :
+
+$$\rho gh=1000\times9,81\times12\approx1,18\times10^5\,Pa$$
+
+$$P\approx2,18\times10^5\,Pa$$
+
+La pression est un peu plus du double de la pression atmospherique.

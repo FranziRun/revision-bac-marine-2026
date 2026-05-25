@@ -359,3 +359,92 @@ Rediger une phrase de conclusion pour :
 4. un circuit RC dont la charge est presque terminee a $5\\tau$.
 
 Objectif : s'entrainer a conclure sans refaire tout le calcul.
+
+## Exercice 23 : probleme transversal type bac
+
+Un laboratoire veut verifier la concentration d'une solution d'eau oxygenee. On preleve $V_A=10,0\,mL$ de solution diluee. On titre par une solution de permanganate de potassium acidifiee de concentration $C_B=2,00\times10^{-2}\,mol.L^{-1}$. L'equivalence est obtenue pour $V_E=11,2\,mL$.
+
+Equation :
+
+$$2MnO_4^-+5H_2O_2+6H^+\rightarrow2Mn^{2+}+5O_2+8H_2O$$
+
+La solution titree a ete obtenue en diluant 10 fois la solution commerciale.
+
+1. Identifier l'oxydant et le reducteur.
+2. Ecrire la relation a l'equivalence.
+3. Calculer la concentration de la solution diluee en $H_2O_2$.
+4. En deduire la concentration commerciale.
+5. Citer deux sources d'incertitude experimentale.
+
+Correction :
+
+L'ion permanganate est l'oxydant ; l'eau oxygenee est le reducteur.
+
+$$\frac{n(MnO_4^-)}{2}=\frac{n(H_2O_2)}{5}$$
+
+$$\frac{C_BV_E}{2}=\frac{C_AV_A}{5}$$
+
+$$C_A=\frac{5C_BV_E}{2V_A}=\frac{5\times2,00\times10^{-2}\times11,2}{2\times10,0}=5,60\times10^{-2}\,mol.L^{-1}$$
+
+Solution commerciale :
+
+$$C_0=10C_A=0,560\,mol.L^{-1}$$
+
+Sources : reperage de l'equivalence, lecture burette, pipetage, dilution, concentration du titrant.
+
+## Exercice 24 : etude d'un panneau solaire
+
+Un panneau recoit un eclairement $E=920\,W.m^{-2}$ sur une surface $S=1,8\,m^2$. La tension a ses bornes vaut $U=31\,V$ et l'intensite vaut $I=8,2\,A$.
+
+1. Calculer la puissance lumineuse recue.
+2. Calculer la puissance electrique fournie.
+3. Calculer le rendement.
+4. Expliquer pourquoi ce rendement varie avec la temperature et l'orientation.
+
+Correction :
+
+$$P_{lum}=ES=920\times1,8=1656\,W$$
+
+$$P_e=UI=31\times8,2=254\,W$$
+
+$$\eta=\frac{254}{1656}\times100\approx15,3\,\%$$
+
+L'orientation modifie la puissance recue ; la temperature influence le comportement electrique des cellules.
+
+## Exercice 25 : son, echo et incertitude
+
+Un capteur mesure un echo ultrasonore sur un obstacle. La duree aller-retour mesuree est $\Delta t=18,4\,ms$. La celerite du son vaut $v=343\,m.s^{-1}$.
+
+1. Calculer la distance entre le capteur et l'obstacle.
+2. Si l'incertitude sur la duree vaut $0,2\,ms$, expliquer qualitativement l'effet sur la distance.
+3. Pourquoi la temperature de l'air peut-elle influencer le resultat ?
+
+Correction :
+
+$$d=\frac{v\Delta t}{2}=\frac{343\times18,4\times10^{-3}}{2}\approx3,16\,m$$
+
+Une duree plus grande donne une distance plus grande. La celerite du son depend de la temperature de l'air.
+
+## Exercice 26 : lecture critique d'un resultat
+
+Un eleve annonce : "La constante de temps du circuit est $\tau=2500\,s$" pour $R=5,0\,k\Omega$ et $C=470\,\mu F$.
+
+1. Refaire le calcul.
+2. Identifier l'erreur probable.
+3. Donner la duree de charge quasi complete.
+
+Correction :
+
+$$\tau=RC=5,0\times10^3\times470\times10^{-6}=2,35\,s$$
+
+L'erreur probable est une mauvaise conversion de $\mu F$. Charge quasi complete vers $5\tau\approx12\,s$.
+
+## Exercice 27 : exercice qualitatif de haut niveau
+
+On chauffe un liquide dans un recipient ouvert. La temperature augmente puis reste constante pendant plusieurs minutes alors que le chauffage continue.
+
+1. Interprete l'evolution de la temperature.
+2. Pourquoi l'energie continue-t-elle d'etre recue ?
+3. Quelle formule utiliser pendant le changement d'etat ?
+
+Reponses : la temperature augmente d'abord sans changement d'etat, puis le liquide bout ; l'energie sert a vaporiser le liquide ; on utilise $Q=mL$ pendant le changement d'etat.

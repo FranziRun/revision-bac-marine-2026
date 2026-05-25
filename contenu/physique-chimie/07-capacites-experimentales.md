@@ -359,3 +359,88 @@ Associer la situation au protocole.
 | Mesurer une acceleration | video ou chronophotographie |
 
 Pour chaque ligne, Marine doit savoir nommer la grandeur mesuree, la formule exploitee et une source d'incertitude.
+
+## 18. Approfondissement : construire un protocole robuste
+
+Un protocole robuste doit etre reproductible. Cela signifie qu'un autre eleve doit pouvoir le suivre et obtenir une mesure comparable.
+
+Elements indispensables :
+
+- materiel precis ;
+- grandeur mesuree ;
+- grandeur controlee ;
+- nombre de mesures ;
+- methode d'exploitation ;
+- incertitudes principales ;
+- consigne de securite si necessaire.
+
+### Exemple : mesurer une resistance
+
+Protocole :
+
+1. Monter un circuit avec generateur reglable, conducteur ohmique, amperemetre en serie, voltmetre en derivation.
+2. Faire varier la tension.
+3. Relever plusieurs couples $(I,U)$.
+4. Tracer $U=f(I)$.
+5. Modeliser par une droite.
+6. Identifier la pente a $R$.
+
+Incertitudes : precision des appareils, echauffement du conducteur, lecture, mauvais branchement.
+
+## 19. Exploitation avancee d'une droite
+
+Si une droite experimentale ne passe pas par l'origine alors que le modele prevoit $y=ax$, il ne faut pas conclure immediatement que le modele est faux.
+
+Causes possibles :
+
+- erreur de zero ;
+- offset d'un capteur ;
+- grandeur parasite constante ;
+- incertitudes de mesure ;
+- modele incomplet.
+
+Phrase de copie :
+
+> L'ordonnee a l'origine non nulle peut indiquer un biais experimental. Le modele de proportionnalite reste acceptable si l'ecart est faible devant les incertitudes et si les points sont globalement alignes.
+
+### Exercice avance 7 : etalonnage
+
+Un capteur donne la relation experimentale $U=0,048C+0,012$, avec $U$ en V et $C$ en mmol.L$^{-1}$. On mesure $U=0,300\,V$ pour une solution inconnue.
+
+1. Calculer $C$.
+2. Que represente $0,012\,V$ ?
+3. Pourquoi ne faut-il pas utiliser directement $U=0,048C$ ?
+
+Correction :
+
+$$C=\frac{U-0,012}{0,048}=\frac{0,288}{0,048}=6,0\,mmol.L^{-1}$$
+
+$0,012\,V$ est un offset. L'oublier surestimerait la concentration.
+
+## 20. Experience difficile : valider un modele
+
+On mesure la periode d'un pendule pour differentes longueurs. Le modele fourni est :
+
+$$T=2\pi\sqrt{\frac{\ell}{g}}$$
+
+Pour verifier le modele, il est plus efficace de tracer $T^2$ en fonction de $\ell$ :
+
+$$T^2=\frac{4\pi^2}{g}\ell$$
+
+La pente vaut donc :
+
+$$a=\frac{4\pi^2}{g}$$
+
+### Exercice avance 8 : pendule
+
+Une regression donne une pente $a=4,05\,s^2.m^{-1}$ pour la courbe $T^2=f(\ell)$.
+
+1. En deduire $g$.
+2. Comparer a $9,81\,m.s^{-2}$.
+3. Proposer une source d'ecart.
+
+Correction :
+
+$$g=\frac{4\pi^2}{a}=\frac{39,48}{4,05}\approx9,75\,m.s^{-2}$$
+
+La valeur est proche de $9,81\,m.s^{-2}$. Ecarts possibles : angle trop grand, frottements, mesure de longueur, chronometrage.

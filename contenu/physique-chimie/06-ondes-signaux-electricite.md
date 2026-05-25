@@ -371,3 +371,82 @@ Correction :
 $$T=\\frac{U-0,50}{0,020}=30^\\circ C$$
 
 La sensibilite vaut $0,020\\,V.^\\circ C^{-1}$ ; plus elle est grande, plus le signal varie fortement pour une meme variation de temperature.
+
+## 17. Approfondissement : effet Doppler quantitatif simple
+
+L'effet Doppler correspond a une variation de frequence percue lorsque la source et le recepteur sont en mouvement relatif. Au bac, on peut surtout demander une interpretation qualitative ou l'exploitation d'une relation fournie.
+
+Pour une source qui se rapproche, la frequence recue est plus grande que la frequence emise. Pour une source qui s'eloigne, elle est plus petite.
+
+Applications :
+
+- radar routier ;
+- echographie Doppler ;
+- astrophysique avec decalage spectral ;
+- mesure de vitesse par ultrasons.
+
+### Exercice avance 8 : radar ultrason
+
+Un emetteur envoie des ultrasons de frequence $f=40,0\,kHz$. L'echo recu presente une frequence legerement plus grande.
+
+1. L'obstacle se rapproche-t-il ou s'eloigne-t-il ?
+2. Pourquoi la frequence augmente-t-elle ?
+3. Quelle autre information faudrait-il pour calculer une vitesse ?
+
+Reponses : il se rapproche ; les fronts d'onde sont rencontres plus frequemment ; il faudrait une relation Doppler ou un etalonnage reliant decalage de frequence et vitesse.
+
+## 18. Interferences lumineuses : interfrange
+
+Dans un dispositif a deux fentes, on peut observer des franges brillantes et sombres. L'interfrange $i$ est la distance entre deux franges brillantes consecutives.
+
+Une relation classique, lorsque l'ecran est loin des fentes, est :
+
+$$i=\frac{\lambda D}{b}$$
+
+avec :
+
+- $\lambda$ longueur d'onde ;
+- $D$ distance fentes-ecran ;
+- $b$ distance entre les deux fentes.
+
+### Exercice avance 9 : interfrange
+
+On observe des interferences avec un laser de longueur d'onde $\lambda=632\,nm$. La distance fentes-ecran vaut $D=2,00\,m$ et l'ecart entre les fentes vaut $b=0,40\,mm$.
+
+1. Calculer l'interfrange.
+2. Dire comment evolue $i$ si on eloigne l'ecran.
+3. Dire comment evolue $i$ si on augmente $b$.
+
+Correction :
+
+$$i=\frac{632\times10^{-9}\times2,00}{0,40\times10^{-3}}=3,16\times10^{-3}\,m$$
+
+Donc $i\approx3,2\,mm$. L'interfrange augmente avec $D$ et diminue quand $b$ augmente.
+
+## 19. Circuit RC : equation differentielle
+
+Le circuit RC peut etre relie a une equation differentielle. En charge, la tension $u_C$ verifie une equation du type :
+
+$$\frac{du_C}{dt}+\frac{1}{RC}u_C=\frac{E}{RC}$$
+
+La solution tend vers $E$. La constante $\tau=RC$ fixe la rapidite d'evolution.
+
+Il n'est pas necessaire de resoudre cette equation a chaque exercice, mais la connaitre aide a comprendre pourquoi la charge est progressive et non instantanee.
+
+### Exercice avance 10 : lecture de modele
+
+On donne :
+
+$$u_C(t)=E\left(1-e^{-t/\tau}\right)$$
+
+1. Verifier que $u_C(0)=0$.
+2. Determiner la limite de $u_C(t)$ quand $t$ devient tres grand.
+3. Retrouver $u_C(\tau)\approx0,63E$.
+
+Correction :
+
+$$u_C(0)=E(1-1)=0$$
+
+Quand $t\to+\infty$, $e^{-t/\tau}\to0$, donc $u_C\to E$.
+
+$$u_C(\tau)=E(1-e^{-1})\approx0,63E$$

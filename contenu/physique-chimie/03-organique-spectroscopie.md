@@ -266,3 +266,81 @@ Questions possibles :
 | 45 min | RMN : integration/multiplicite | 3 fragments reconnus |
 | 55 min | Exercices 3 a 5 | Corrections annotees |
 | 25 min | Protocole de synthese | 6 operations avec leur but |
+
+## 13. Approfondissement : strategie de synthese
+
+Une synthese organique n'est pas seulement un calcul de rendement. Elle oblige a raisonner sur un compromis :
+
+- obtenir assez de produit ;
+- obtenir un produit pur ;
+- limiter les pertes ;
+- travailler en securite ;
+- reduire l'impact environnemental ;
+- choisir une methode d'identification fiable.
+
+### Chauffage a reflux
+
+Le chauffage a reflux permet d'augmenter la temperature du milieu reactionnel, donc souvent la vitesse de reaction, sans perdre les especes volatiles. Les vapeurs montent, se condensent dans le refrigerant, puis retombent dans le ballon.
+
+Il faut savoir expliquer deux points :
+
+- le chauffage accelere la transformation ;
+- le refrigerant evite les pertes de matiere.
+
+### Extraction liquide-liquide
+
+Une espece organique peut etre plus soluble dans un solvant organique que dans l'eau. L'ampoule a decanter permet de separer deux phases non miscibles. Pour identifier la phase organique, on compare souvent les densites ou on sait si le solvant organique est plus dense que l'eau.
+
+Erreur classique : ouvrir le robinet sans degazer. Si une reaction produit du gaz ou si un solvant volatil est utilise, une surpression peut apparaitre.
+
+## 14. Spectres croises : IR + RMN
+
+Dans un sujet avance, un seul spectre ne suffit pas toujours. La bonne methode consiste a croiser les informations.
+
+Exemple :
+
+- IR : bande $C=O$ intense vers $1740\,cm^{-1}$, pas de bande O-H large.
+- RMN : triplet 3H, quadruplet 2H, singulet 3H.
+
+Interprétation : la presence de $C=O$ sans O-H exclut un acide carboxylique ; le motif triplet/quartet indique un groupe ethyle ; le singulet 3H proche d'un carbonyle suggere $CH_3CO-$. Une molecule compatible est un ester comme l'ethanoate d'ethyle.
+
+## 15. Exercices avances
+
+### Exercice 6 : purification et rendement apparent
+
+Une synthese donne $m=5,8\,g$ de produit brut. Apres purification, on obtient $m=4,9\,g$ de produit pur. La masse maximale theorique est $6,2\,g$.
+
+1. Calculer le rendement brut.
+2. Calculer le rendement en produit pur.
+3. Pourquoi le rendement brut peut-il etre trompeur ?
+
+Correction :
+
+$$\eta_{brut}=\frac{5,8}{6,2}\times100\approx94\,\%$$
+
+$$\eta_{pur}=\frac{4,9}{6,2}\times100\approx79\,\%$$
+
+Le produit brut peut contenir solvant, eau, reactifs non consommes ou impuretes.
+
+### Exercice 7 : protocole a justifier
+
+On realise la synthese d'un ester. Le protocole indique : chauffage a reflux, extraction avec un solvant organique, lavage avec une solution aqueuse basique, sechage sur sulfate de magnesium anhydre, puis IR.
+
+1. Donner le role du chauffage a reflux.
+2. Pourquoi laver avec une solution basique ?
+3. A quoi sert le sulfate de magnesium anhydre ?
+4. Quelle bande IR permettrait de verifier la presence d'un ester ?
+
+Pistes : accelerer sans pertes ; eliminer un acide residuel ; enlever l'eau ; bande $C=O$ intense, absence de large O-H acide.
+
+### Exercice 8 : identifier une molecule
+
+Trois molecules sont proposees : propan-1-ol, propanone, acide propanoique.
+
+Spectre IR : bande intense vers $1715\,cm^{-1}$ ; pas de large bande entre $2500$ et $3300\,cm^{-1}$ ; pas de large bande nette vers $3300\,cm^{-1}$.
+
+1. Quelle famille est exclue par absence de O-H ?
+2. Quelle liaison indique la bande a $1715\,cm^{-1}$ ?
+3. Quelle molecule choisir ?
+
+Correction : alcool et acide exclus ; $C=O$ ; propanone.

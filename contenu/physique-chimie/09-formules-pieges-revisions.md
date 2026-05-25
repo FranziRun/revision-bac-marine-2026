@@ -344,3 +344,53 @@ Dire sans fiche : puissance, energie electrique, transfert thermique, premier pr
 Dire sans fiche : periode, frequence, longueur d'onde, diffraction, photon, loi d'Ohm, condensateur, constante de temps.
 
 Pour chaque formule, Marine doit ajouter une unite et une condition. Si elle ne peut pas donner la condition, la formule n'est pas encore vraiment maitrisee.
+
+## 17. Pieges avances a connaitre
+
+| Situation | Piege | Correction |
+|---|---|---|
+| Titrage redox | oublier $H^+$ dans l'equation | verifier l'equilibrage en milieu acide |
+| Solution tampon | croire que $pH=pK_a$ signifie pH neutre | cela signifie $[AH]=[A^-]$ |
+| Projectile | croire que la vitesse est nulle au sommet | seule la composante verticale est nulle |
+| Mouvement circulaire | croire que vitesse constante implique acceleration nulle | la direction de $\\vec v$ change |
+| Calorimetrie | utiliser $Q=mc\\Delta T$ pendant fusion | utiliser $Q=mL$ |
+| Bernoulli | oublier les conditions ideales | stationnaire, incompressible, pertes negligeables |
+| Diffraction | garder $a$ en mm et $\\lambda$ en nm | tout convertir en SI |
+| RC | croire que $u_C(\\tau)=E$ | $u_C(\\tau)\\approx0,63E$ |
+
+## 18. Formules bonus selon sujets
+
+Ces formules peuvent apparaitre si l'enonce les guide ou si le chapitre est mobilise.
+
+| Formule | Usage |
+|---|---|
+| $Q=mL$ | changement d'etat |
+| $P=P_0+\rho gh$ | pression dans un liquide au repos |
+| $a=\\frac{v^2}{R}$ | mouvement circulaire uniforme |
+| $\\vec p=m\\vec v$ | quantite de mouvement |
+| $i=\\frac{\\lambda D}{b}$ | interferences lumineuses |
+| $u_C(t)=E(1-e^{-t/\\tau})$ | charge d'un condensateur si formule donnee |
+
+Le but n'est pas de tout utiliser spontanement, mais de savoir reconnaitre ces relations si un sujet les introduit.
+
+## 19. Entrainement "conditions uniquement"
+
+Pour chaque formule, donner seulement les conditions :
+
+1. $PV=nRT$
+2. $Q=mc\\Delta T$
+3. $\\sum\\vec F=m\\vec a$
+4. $E_m=constante$
+5. $\\theta\\approx\\lambda/a$
+6. $P+\\frac12\\rho v^2+\rho gz=constante$
+7. $pH=pK_a+\log([A^-]/[AH])$
+
+Correction rapide :
+
+1. Gaz parfait, SI, $T$ en K.
+2. Pas de changement d'etat.
+3. Referentiel galileen, masse constante.
+4. Frottements negligeables et forces conservatives.
+5. Diffraction, petits angles, radians.
+6. Fluide ideal, incompressible, stationnaire, pertes negligeables.
+7. Couple acide/base avec les deux formes presentes.

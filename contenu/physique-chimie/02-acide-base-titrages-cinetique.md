@@ -315,3 +315,84 @@ Resultat : $C_A\approx6,13\times10^{-2}\,mol.L^{-1}$.
 5. Quelle grandeur lit-on pour determiner $t_{1/2}$ ?
 
 Reponses : concentrations egales des deux formes ; rapidite et avancement final sont deux questions differentes ; il accelere les deux sens de l'evolution sans modifier l'equilibre ; les reactifs sont introduits dans les proportions stoechiometriques ; la date ou l'avancement atteint la moitie de sa valeur finale.
+
+## 14. Approfondissement : solution tampon et choix du modele
+
+Une solution tampon est une solution dont le pH varie peu lorsqu'on ajoute une petite quantite d'acide ou de base, ou lorsqu'on dilue moderement. Elle contient en general un acide faible $AH$ et sa base conjuguee $A^-$ en quantites comparables.
+
+La relation :
+
+$$pH=pK_a+\log\left(\frac{[A^-]}{[AH]}\right)$$
+
+montre que le pH depend surtout du rapport des deux concentrations. Si on dilue les deux especes dans les memes proportions, le rapport change peu : le pH varie peu.
+
+Exemple : dans le sang, des couples acide-base contribuent a maintenir un pH dans une zone etroite. Au bac, il ne faut pas entrer dans une biochimie detaillee ; il faut retenir l'idee de regulation par couple acide/base conjugue.
+
+### Exercice avance 7 : tampon
+
+On prepare une solution contenant $[AH]=2,0\times10^{-2}\,mol.L^{-1}$ et $[A^-]=5,0\times10^{-2}\,mol.L^{-1}$. On donne $pK_a=4,8$.
+
+1. Calculer le pH.
+2. Dire quelle forme predomine.
+3. Expliquer qualitativement pourquoi l'ajout d'une faible quantite d'acide fait peu varier le pH.
+
+Correction :
+
+$$pH=4,8+\log\left(\frac{5,0\times10^{-2}}{2,0\times10^{-2}}\right)$$
+
+$$pH=4,8+\log(2,5)\approx5,2$$
+
+La forme basique $A^-$ predomine car $pH>pK_a$. Un ajout d'acide consomme une partie de $A^-$ pour reformer $AH$, ce qui limite la variation du rapport.
+
+## 15. Titrage difficile : melange et choix de l'indicateur
+
+Dans un sujet plus avance, il peut y avoir plusieurs difficultes en meme temps :
+
+- dilution avant titrage ;
+- reaction avec coefficients ;
+- choix d'un indicateur ;
+- interpretation d'une courbe ;
+- incertitude sur $V_E$.
+
+La strategie reste toujours la meme : remonter a la quantite de matiere dans le prelevement, puis corriger la dilution si besoin.
+
+### Exercice avance 8 : dosage apres dilution
+
+Une solution commerciale d'acide est diluee 25 fois. On preleve $V_A=20,0\,mL$ de la solution diluee. On titre par une base de concentration $C_B=0,0500\,mol.L^{-1}$. L'equivalence est atteinte pour $V_E=16,8\,mL$. La reaction est 1:1.
+
+1. Calculer la concentration de la solution diluee.
+2. Calculer la concentration de la solution commerciale.
+3. Si l'incertitude sur $V_E$ vaut $0,1\,mL$, expliquer qualitativement son effet sur la concentration.
+
+Correction :
+
+$$C_A=\frac{C_BV_E}{V_A}=\frac{0,0500\times16,8}{20,0}=4,20\times10^{-2}\,mol.L^{-1}$$
+
+La solution commerciale est 25 fois plus concentree :
+
+$$C_0=1,05\,mol.L^{-1}$$
+
+Si $V_E$ est surestime, $C_A$ puis $C_0$ sont surestimees. L'erreur relative sur la concentration suit directement celle sur $V_E$ si les autres grandeurs sont supposees exactes.
+
+## 16. Cinetique avancee : lecture de vitesse
+
+Si une courbe donne $x(t)$, la vitesse volumique de reaction peut etre reliee a la pente :
+
+$$v(t)=\frac{1}{V}\frac{dx}{dt}$$
+
+Au lycee, on ne demande pas toujours un calcul differentiel complet, mais il faut savoir interpreter :
+
+- pente forte : evolution rapide ;
+- pente faible : evolution lente ;
+- pente nulle : etat final atteint ;
+- tangente a l'origine : vitesse initiale.
+
+### Exercice avance 9 : comparer deux experiences
+
+Deux experiences suivent la meme reaction. Dans l'experience A, $t_{1/2}=40\,s$. Dans l'experience B, $t_{1/2}=120\,s$. Les quantites initiales sont identiques.
+
+1. Quelle experience est la plus rapide ?
+2. Proposer deux causes possibles.
+3. Le fait que A soit plus rapide prouve-t-il que son avancement final est plus grand ?
+
+Reponses : A est plus rapide ; temperature plus elevee, catalyseur, concentrations plus grandes ; non, rapidite et etat final sont deux informations differentes.

@@ -324,3 +324,108 @@ Exemple : "La concentration de la solution titree vaut $8,2\\times10^{-2}\\,mol.
 Un eleve ecrit : "$V_E=12,0\\,mL$, donc $C_A=C_B\\times12,0$." Trouver deux erreurs.
 
 Correction : il manque le volume preleve $V_A$ et les volumes doivent etre utilises dans des unites coherentes ; il faut aussi verifier les coefficients stoechiometriques.
+
+## Niveau 7 : problemes longs difficiles mais niveau terminale
+
+### G1. Systeme chimique complet
+
+Une solution d'acide faible $AH$ a une concentration initiale $C=5,0\times10^{-2}\,mol.L^{-1}$. Son pH vaut $2,90$.
+
+1. Calculer $[H_3O^+]$.
+2. Determiner le taux d'avancement final approximatif de la reaction avec l'eau.
+3. La transformation est-elle totale ?
+4. On ajoute une quantite de $A^-$ pour obtenir $[A^-]=[AH]$. Quel est alors le lien entre pH et $pK_a$ ?
+
+Correction :
+
+$$[H_3O^+]=10^{-2,90}\approx1,26\times10^{-3}\,mol.L^{-1}$$
+
+$$\tau\approx\frac{[H_3O^+]}{C}\approx2,5\,\%$$
+
+La transformation est limitee. Si $[A^-]=[AH]$, alors $pH=pK_a$.
+
+### G2. Mecanique avec deux methodes
+
+Un objet glisse sans frottement depuis le repos sur une piste de hauteur $h=1,80\,m$, puis quitte la piste horizontalement a une hauteur $H=1,25\,m$ du sol.
+
+1. Determiner sa vitesse a la sortie par conservation de l'energie.
+2. Determiner la duree de chute jusqu'au sol.
+3. Calculer la portee horizontale.
+4. Dire ou les frottements modifieraient le raisonnement.
+
+Correction :
+
+$$mgh=\frac12mv^2$$
+
+$$v=\sqrt{2gh}\approx5,94\,m.s^{-1}$$
+
+$$t=\sqrt{\frac{2H}{g}}\approx0,505\,s$$
+
+$$d=vt\approx3,00\,m$$
+
+Avec frottements, l'energie mecanique ne serait pas conservee sur la piste.
+
+### G3. Thermique avec changement d'etat
+
+On apporte $Q=1,20\times10^5\,J$ a $m=0,250\,kg$ de glace initialement a $0^\circ C$. On donne $L_f=3,34\times10^5\,J.kg^{-1}$ et $c_e=4180\,J.kg^{-1}.K^{-1}$.
+
+1. Calculer l'energie necessaire pour fondre toute la glace.
+2. Reste-t-il de l'energie apres fusion ?
+3. Si oui, calculer la temperature finale de l'eau.
+
+Correction :
+
+$$Q_f=mL_f=0,250\times3,34\times10^5=8,35\times10^4\,J$$
+
+Il reste :
+
+$$Q_r=1,20\times10^5-8,35\times10^4=3,65\times10^4\,J$$
+
+$$\Delta T=\frac{Q_r}{mc}=\frac{3,65\times10^4}{0,250\times4180}\approx34,9^\circ C$$
+
+Temperature finale : environ $35^\circ C$.
+
+### G4. Optique et photon
+
+Un laser de longueur d'onde $532\,nm$ est utilise dans une experience de diffraction. Une lentille convergente de distance focale $f'=15,0\,cm$ forme aussi une image d'un objet situe a $30,0\,cm$ avant la lentille.
+
+1. Calculer l'energie d'un photon du laser.
+2. Determiner la position de l'image.
+3. Calculer le grandissement.
+4. Dire si l'image est renversee.
+
+Correction :
+
+$$E=\frac{hc}{\lambda}\approx3,74\times10^{-19}\,J$$
+
+Avec $\overline{OA}=-30,0\,cm$ :
+
+$$\frac{1}{15,0}=\frac{1}{\overline{OA'}}-\frac{1}{-30,0}$$
+
+$$\frac{1}{\overline{OA'}}=\frac{1}{15,0}-\frac{1}{30,0}=\frac{1}{30,0}$$
+
+Donc $\overline{OA'}=30,0\,cm$ et $\gamma=-1$. Image renversee, meme taille.
+
+### G5. Exploitation experimentale
+
+Un capteur donne une tension $U$ pour une concentration $C$. La droite d'etalonnage est $U=0,120C+0,030$, avec $U$ en V et $C$ en mmol.L$^{-1}$. Une solution inconnue donne $U=0,510\,V$.
+
+1. Calculer $C$.
+2. Que se passerait-il si on oubliait l'ordonnee a l'origine ?
+3. Pourquoi faut-il rester dans la gamme d'etalonnage ?
+
+Correction :
+
+$$C=\frac{0,510-0,030}{0,120}=4,00\,mmol.L^{-1}$$
+
+Oublier l'offset donnerait $4,25\,mmol.L^{-1}$, donc une surestimation. Hors gamme, la relation lineaire n'est pas garantie.
+
+## Bilan final de difficulte
+
+| Niveau | Ce que Marine doit savoir faire |
+|---|---|
+| 1-2 | appliquer les formules sans erreur d'unites |
+| 3-4 | choisir la methode dans un probleme mixte |
+| 5 | expliquer un protocole experimental |
+| 6 | rediger une conclusion physique |
+| 7 | enchainer plusieurs chapitres dans un meme raisonnement |

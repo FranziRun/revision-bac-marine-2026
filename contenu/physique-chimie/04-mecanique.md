@@ -329,3 +329,77 @@ Point de verification :
 $$E_{diss}=mgh-\\frac12mv_f^2$$
 
 $$f\\approx\\frac{E_{diss}}{L}$$
+
+## 15. Approfondissement : mouvement circulaire et acceleration
+
+Un mouvement peut etre accelere meme si la valeur de la vitesse reste constante. C'est le cas d'un mouvement circulaire uniforme : le vecteur vitesse change de direction a chaque instant.
+
+Pour un mouvement circulaire de rayon $R$ et de vitesse $v$ constante, l'acceleration est dirigee vers le centre :
+
+$$a=\frac{v^2}{R}$$
+
+Cette acceleration est dite centripete. Elle n'est pas une nouvelle force : elle est la consequence de la resultante des forces dirigee vers le centre.
+
+Exemple : une voiture dans un virage a vitesse constante subit une acceleration parce que sa direction change. Si les frottements avec la route ne fournissent pas assez de force laterale, la voiture glisse.
+
+### Exercice avance 7 : virage
+
+Une voiture de masse $m=1000\,kg$ prend un virage de rayon $R=50\,m$ a la vitesse $v=12\,m.s^{-1}$.
+
+1. Calculer l'acceleration centripete.
+2. Calculer la force resultante horizontale necessaire.
+3. Expliquer le role des frottements.
+
+Correction :
+
+$$a=\frac{v^2}{R}=\frac{144}{50}=2,88\,m.s^{-2}$$
+
+$$F=ma=2,88\times10^3\,N$$
+
+Les frottements statiques entre pneus et route fournissent la force laterale qui courbe la trajectoire.
+
+## 16. Quantite de mouvement et recul
+
+Pour un systeme isole ou pseudo-isole, la quantite de mouvement totale se conserve :
+
+$$\vec{p}=m\vec{v}$$
+
+$$\sum \vec{p}_{avant}=\sum \vec{p}_{apres}$$
+
+Cette methode est utile pour les explosions, reculs ou collisions simples. Elle ne remplace pas l'energie : lors d'un choc, l'energie cinetique n'est pas toujours conservee.
+
+### Exercice avance 8 : recul
+
+Un patineur de masse $M=60\,kg$ immobile lance vers l'avant un medecine-ball de masse $m=3,0\,kg$ a la vitesse $v=4,0\,m.s^{-1}$ par rapport au sol. On neglige les frottements.
+
+1. Ecrire la conservation de la quantite de mouvement.
+2. Determiner la vitesse de recul du patineur.
+3. Pourquoi l'energie cinetique finale n'est-elle pas nulle alors qu'elle etait nulle au depart ?
+
+Correction :
+
+Au depart, la quantite de mouvement totale est nulle.
+
+$$m v + M V=0$$
+
+$$V=-\frac{mv}{M}=-\frac{3,0\times4,0}{60}=-0,20\,m.s^{-1}$$
+
+L'energie finale provient du travail musculaire du patineur.
+
+## 17. Probleme de synthese : projectile avec cible
+
+Une balle est lancee horizontalement depuis une hauteur $h=2,45\,m$. La cible est situee a $d=5,0\,m$ horizontalement. On neglige les frottements.
+
+1. Determiner la duree de chute.
+2. En deduire la vitesse horizontale initiale necessaire pour atteindre la cible.
+3. Expliquer pourquoi la masse n'intervient pas.
+
+Correction :
+
+$$h=\frac12gt^2$$
+
+$$t=\sqrt{\frac{2h}{g}}=\sqrt{\frac{4,90}{9,81}}\approx0,707\,s$$
+
+$$v_0=\frac{d}{t}\approx7,1\,m.s^{-1}$$
+
+La masse s'elimine car l'acceleration de chute libre vaut $g$ si les frottements sont negliges.
